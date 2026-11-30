@@ -1,19 +1,19 @@
 {
- "built": "2026-11-29T18:06:17Z",
+ "built": "2026-11-30T22:53:25Z",
  "country": "United Kingdom",
  "area": "oncology",
- "studies": 1176,
- "registryTotal": 3250,
- "sites": 6553,
+ "studies": 1172,
+ "registryTotal": 3228,
+ "sites": 6548,
  "bySource": {
-  "ctgov": 963,
+  "ctgov": 959,
   "ctis": 0,
   "isrctn": 213,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "general": 91,
+  "general": 89,
   "childhood": 55,
   "breast": 136,
   "leukemia": 115,
@@ -23,14 +23,14 @@
   "pancreas": 70,
   "upperGI": 62,
   "colorectal": 115,
-  "prostate": 122,
+  "prostate": 121,
   "kidney": 36,
   "myeloma": 58,
   "bladder": 50,
   "neuroendocrine": 13,
   "lymphoma": 113,
   "headneck": 58,
-  "gyn": 99,
+  "gyn": 98,
   "solid": 148,
   "skin": 63,
   "liver": 54,
@@ -39,10 +39,10 @@
   "thyroid": 10
  },
  "kinds": {
-  "obs": 296,
-  "support": 104,
-  "treat": 744,
-  "diag": 32
+  "obs": 295,
+  "support": 103,
+  "treat": 743,
+  "diag": 31
  },
  "source": "ClinicalTrials.gov API v2"
 }
