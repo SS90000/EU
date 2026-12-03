@@ -1,12 +1,12 @@
 {
- "built": "2026-12-02T07:15:48Z",
+ "built": "2026-12-03T11:56:23Z",
  "country": "Spain",
  "area": "rare",
- "studies": 1292,
- "registryTotal": 3589,
- "sites": 7416,
+ "studies": 1293,
+ "registryTotal": 3591,
+ "sites": 7419,
  "bySource": {
-  "ctgov": 772,
+  "ctgov": 773,
   "ctis": 518,
   "isrctn": 2,
   "drks": 0
@@ -16,23 +16,23 @@
   "rareneuro": 224,
   "heart": 204,
   "infection": 47,
-  "genetic": 563,
-  "rarecancer": 528,
+  "genetic": 562,
+  "rarecancer": 527,
   "blood": 354,
-  "immune": 383,
+  "immune": 384,
   "musculoskeletal": 178,
   "lung": 134,
-  "skin": 158,
-  "raregeneral": 12,
-  "metabolic": 137,
-  "digestive": 96,
+  "skin": 160,
+  "raregeneral": 13,
+  "metabolic": 136,
+  "digestive": 97,
   "eyeent": 36,
-  "kidney": 70
+  "kidney": 69
  },
  "kinds": {
-  "treat": 1096,
-  "obs": 157,
-  "support": 34,
+  "treat": 1097,
+  "obs": 158,
+  "support": 33,
   "diag": 5
  },
  "source": "ClinicalTrials.gov API v2"

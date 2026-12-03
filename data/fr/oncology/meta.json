@@ -1,37 +1,37 @@
 {
- "built": "2026-12-02T07:12:38Z",
+ "built": "2026-12-03T11:53:28Z",
  "country": "France",
  "area": "oncology",
  "studies": 2565,
- "registryTotal": 7382,
- "sites": 20002,
+ "registryTotal": 7378,
+ "sites": 20028,
  "bySource": {
-  "ctgov": 1951,
-  "ctis": 611,
+  "ctgov": 1950,
+  "ctis": 612,
   "isrctn": 3,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
   "liver": 144,
-  "solid": 308,
-  "breast": 302,
+  "solid": 309,
+  "breast": 301,
   "upperGI": 121,
   "skin": 121,
   "leukemia": 281,
-  "general": 207,
-  "lymphoma": 225,
+  "general": 206,
+  "lymphoma": 223,
   "headneck": 122,
   "sarcoma": 103,
   "myeloma": 106,
   "lung": 396,
   "brain": 141,
-  "colorectal": 240,
-  "prostate": 130,
+  "colorectal": 238,
+  "prostate": 131,
   "germcell": 18,
   "pancreas": 146,
   "kidney": 67,
-  "gyn": 200,
+  "gyn": 201,
   "childhood": 110,
   "neuroendocrine": 59,
   "bladder": 93,
@@ -39,10 +39,10 @@
   "thyroid": 13
  },
  "kinds": {
-  "treat": 1610,
+  "treat": 1611,
   "obs": 455,
   "diag": 123,
-  "support": 377
+  "support": 376
  },
  "source": "ClinicalTrials.gov API v2"
 }

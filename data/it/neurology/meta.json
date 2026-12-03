@@ -1,12 +1,12 @@
 {
- "built": "2026-12-02T07:15:19Z",
+ "built": "2026-12-03T11:55:56Z",
  "country": "Italy",
  "area": "neurology",
- "studies": 816,
- "registryTotal": 4590,
- "sites": 2759,
+ "studies": 815,
+ "registryTotal": 4588,
+ "sites": 2758,
  "bySource": {
-  "ctgov": 675,
+  "ctgov": 674,
   "ctis": 138,
   "isrctn": 3,
   "drks": 0
@@ -26,11 +26,11 @@
   "injury": 44,
   "sleep": 37,
   "neuroinfect": 16,
-  "generalneuro": 8
+  "generalneuro": 7
  },
  "kinds": {
   "treat": 410,
-  "obs": 291,
+  "obs": 290,
   "support": 87,
   "diag": 28
  },
