@@ -1,27 +1,27 @@
 {
- "built": "2026-12-04T18:21:10Z",
+ "built": "2026-12-05T18:24:09Z",
  "country": "Spain",
  "area": "rare",
- "studies": 1296,
+ "studies": 1295,
  "registryTotal": 3598,
- "sites": 7453,
+ "sites": 7449,
  "bySource": {
   "ctgov": 774,
-  "ctis": 520,
+  "ctis": 519,
   "isrctn": 2,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
   "rareneuro": 224,
-  "heart": 205,
+  "heart": 206,
   "infection": 47,
-  "genetic": 563,
+  "genetic": 562,
   "rarecancer": 530,
   "blood": 355,
-  "immune": 386,
-  "musculoskeletal": 178,
-  "lung": 134,
+  "immune": 385,
+  "musculoskeletal": 177,
+  "lung": 135,
   "skin": 160,
   "raregeneral": 13,
   "metabolic": 136,
@@ -30,7 +30,7 @@
   "kidney": 69
  },
  "kinds": {
-  "treat": 1100,
+  "treat": 1099,
   "obs": 158,
   "support": 33,
   "diag": 5

@@ -1,24 +1,24 @@
 {
- "built": "2026-12-04T18:22:03Z",
+ "built": "2026-12-05T18:24:55Z",
  "country": "United Kingdom",
  "studies": 4340,
  "registryTotal": 3223,
  "areas": {
   "oncology": {
-   "studies": 1168,
-   "sites": 6590
+   "studies": 1169,
+   "sites": 6594
   },
   "neurology": {
    "studies": 609,
    "sites": 2205
   },
   "other": {
-   "studies": 2689,
-   "sites": 10833
+   "studies": 2688,
+   "sites": 10832
   },
   "rare": {
-   "studies": 878,
-   "sites": 4138
+   "studies": 879,
+   "sites": 4142
   }
  },
  "hcOnly": 0,

@@ -1,14 +1,14 @@
 {
- "built": "2026-12-04T18:22:03Z",
+ "built": "2026-12-05T18:24:55Z",
  "country": "United Kingdom",
  "area": "oncology",
- "studies": 1168,
+ "studies": 1169,
  "registryTotal": 3223,
- "sites": 6590,
+ "sites": 6594,
  "bySource": {
   "ctgov": 956,
   "ctis": 0,
-  "isrctn": 212,
+  "isrctn": 213,
   "drks": 0
  },
  "hcOnly": 0,
@@ -25,7 +25,7 @@
   "colorectal": 114,
   "prostate": 118,
   "kidney": 34,
-  "myeloma": 57,
+  "myeloma": 58,
   "bladder": 48,
   "neuroendocrine": 13,
   "lymphoma": 112,
@@ -41,7 +41,7 @@
  "kinds": {
   "obs": 294,
   "support": 104,
-  "treat": 739,
+  "treat": 740,
   "diag": 31
  },
  "source": "ClinicalTrials.gov API v2"

@@ -1,24 +1,24 @@
 {
- "built": "2026-12-04T18:20:32Z",
+ "built": "2026-12-05T18:23:35Z",
  "country": "Italy",
  "area": "other",
- "studies": 3002,
+ "studies": 3000,
  "registryTotal": 4595,
- "sites": 10994,
+ "sites": 10973,
  "bySource": {
   "ctgov": 2424,
-  "ctis": 562,
+  "ctis": 560,
   "isrctn": 16,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
   "lung": 302,
-  "women": 285,
-  "genetic": 506,
+  "women": 284,
+  "genetic": 504,
   "eyeent": 186,
-  "immune": 424,
-  "musculoskeletal": 455,
+  "immune": 423,
+  "musculoskeletal": 454,
   "digestive": 328,
   "pain": 344,
   "heart": 702,
@@ -32,7 +32,7 @@
   "general": 163
  },
  "kinds": {
-  "treat": 1462,
+  "treat": 1460,
   "support": 308,
   "obs": 1150,
   "diag": 82
