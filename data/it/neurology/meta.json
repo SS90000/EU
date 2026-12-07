@@ -1,9 +1,9 @@
 {
- "built": "2026-12-06T18:08:35Z",
+ "built": "2026-12-07T23:12:52Z",
  "country": "Italy",
  "area": "neurology",
  "studies": 819,
- "registryTotal": 4595,
+ "registryTotal": 4600,
  "sites": 2771,
  "bySource": {
   "ctgov": 677,
@@ -15,14 +15,14 @@
  "categories": {
   "stroke": 114,
   "headache": 34,
-  "ms": 73,
+  "ms": 72,
   "neuromuscular": 147,
   "dementia": 137,
   "movement": 108,
   "als": 39,
   "epilepsy": 42,
   "braintumour": 82,
-  "childneuro": 71,
+  "childneuro": 72,
   "injury": 44,
   "sleep": 37,
   "neuroinfect": 16,

@@ -1,10 +1,10 @@
 {
- "built": "2026-12-06T18:05:50Z",
+ "built": "2026-12-07T23:08:15Z",
  "country": "France",
  "area": "rare",
  "studies": 2037,
- "registryTotal": 7383,
- "sites": 12405,
+ "registryTotal": 7379,
+ "sites": 12413,
  "bySource": {
   "ctgov": 1482,
   "ctis": 555,
@@ -13,7 +13,7 @@
  },
  "hcOnly": 0,
  "categories": {
-  "rareneuro": 383,
+  "rareneuro": 384,
   "musculoskeletal": 316,
   "genetic": 833,
   "raregeneral": 36,
@@ -26,7 +26,7 @@
   "digestive": 164,
   "metabolic": 274,
   "infection": 109,
-  "heart": 327,
+  "heart": 326,
   "eyeent": 116
  },
  "kinds": {

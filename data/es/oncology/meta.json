@@ -1,33 +1,33 @@
 {
- "built": "2026-12-06T18:09:09Z",
+ "built": "2026-12-07T23:13:27Z",
  "country": "Spain",
  "area": "oncology",
- "studies": 1832,
- "registryTotal": 3598,
- "sites": 13750,
+ "studies": 1833,
+ "registryTotal": 3605,
+ "sites": 13761,
  "bySource": {
-  "ctgov": 1212,
-  "ctis": 614,
+  "ctgov": 1214,
+  "ctis": 613,
   "isrctn": 6,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "lung": 331,
+  "lung": 330,
   "solid": 370,
   "general": 66,
   "skin": 97,
-  "headneck": 69,
-  "sarcoma": 64,
+  "headneck": 68,
+  "sarcoma": 63,
   "myeloma": 93,
-  "prostate": 117,
+  "prostate": 118,
   "leukemia": 215,
   "breast": 237,
   "lymphoma": 183,
   "colorectal": 183,
   "gyn": 158,
   "kidney": 42,
-  "childhood": 65,
+  "childhood": 66,
   "neuroendocrine": 22,
   "thyroid": 11,
   "liver": 77,
@@ -42,7 +42,7 @@
   "treat": 1561,
   "obs": 168,
   "support": 83,
-  "diag": 20
+  "diag": 21
  },
  "source": "ClinicalTrials.gov API v2"
 }
