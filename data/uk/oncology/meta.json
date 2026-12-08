@@ -1,14 +1,14 @@
 {
- "built": "2026-12-07T23:14:14Z",
+ "built": "2026-12-08T21:38:44Z",
  "country": "United Kingdom",
  "area": "oncology",
  "studies": 1169,
- "registryTotal": 3225,
- "sites": 6582,
+ "registryTotal": 3231,
+ "sites": 6588,
  "bySource": {
-  "ctgov": 954,
+  "ctgov": 955,
   "ctis": 0,
-  "isrctn": 215,
+  "isrctn": 214,
   "drks": 0
  },
  "hcOnly": 0,
@@ -23,7 +23,7 @@
   "sarcoma": 48,
   "pancreas": 70,
   "upperGI": 62,
-  "colorectal": 114,
+  "colorectal": 115,
   "kidney": 34,
   "myeloma": 58,
   "bladder": 48,
@@ -31,17 +31,17 @@
   "lymphoma": 111,
   "liver": 55,
   "headneck": 58,
-  "gyn": 96,
-  "solid": 147,
-  "skin": 63,
+  "gyn": 95,
+  "solid": 148,
+  "skin": 62,
   "germcell": 11,
   "mesothelioma": 10,
   "thyroid": 10
  },
  "kinds": {
   "obs": 294,
-  "support": 104,
-  "treat": 740,
+  "support": 105,
+  "treat": 739,
   "diag": 31
  },
  "source": "ClinicalTrials.gov API v2"

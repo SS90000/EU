@@ -1,20 +1,20 @@
 {
- "built": "2026-12-07T23:13:27Z",
+ "built": "2026-12-08T21:37:57Z",
  "country": "Spain",
  "area": "neurology",
- "studies": 623,
- "registryTotal": 3605,
- "sites": 2375,
+ "studies": 624,
+ "registryTotal": 3615,
+ "sites": 2376,
  "bySource": {
-  "ctgov": 467,
+  "ctgov": 468,
   "ctis": 150,
   "isrctn": 6,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "dementia": 111,
-  "movement": 66,
+  "dementia": 112,
+  "movement": 67,
   "stroke": 93,
   "headache": 24,
   "ms": 42,
@@ -22,7 +22,7 @@
   "neuromuscular": 112,
   "braintumour": 50,
   "als": 24,
-  "childneuro": 37,
+  "childneuro": 38,
   "injury": 32,
   "sleep": 34,
   "generalneuro": 8,
@@ -30,7 +30,7 @@
  },
  "kinds": {
   "treat": 459,
-  "obs": 106,
+  "obs": 107,
   "support": 52,
   "diag": 6
  },

@@ -1,27 +1,27 @@
 {
- "built": "2026-12-07T23:08:15Z",
+ "built": "2026-12-08T21:35:05Z",
  "country": "France",
  "area": "neurology",
- "studies": 1314,
- "registryTotal": 7379,
- "sites": 4910,
+ "studies": 1312,
+ "registryTotal": 7377,
+ "sites": 4898,
  "bySource": {
-  "ctgov": 1145,
+  "ctgov": 1143,
   "ctis": 166,
   "isrctn": 3,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "stroke": 229,
+  "stroke": 230,
   "neuromuscular": 211,
   "movement": 139,
-  "braintumour": 120,
+  "braintumour": 119,
   "childneuro": 151,
   "epilepsy": 87,
-  "dementia": 172,
+  "dementia": 171,
   "sleep": 72,
-  "ms": 94,
+  "ms": 93,
   "injury": 72,
   "neuroinfect": 25,
   "als": 40,
@@ -29,8 +29,8 @@
   "headache": 22
  },
  "kinds": {
-  "treat": 490,
-  "obs": 381,
+  "treat": 489,
+  "obs": 380,
   "support": 324,
   "diag": 119
  },
