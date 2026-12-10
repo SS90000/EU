@@ -1,10 +1,10 @@
 {
- "built": "2026-12-08T21:36:59Z",
+ "built": "2026-12-10T00:20:56Z",
  "country": "Germany",
  "area": "neurology",
  "studies": 1093,
- "registryTotal": 3142,
- "sites": 4215,
+ "registryTotal": 3146,
+ "sites": 4204,
  "bySource": {
   "ctgov": 406,
   "ctis": 134,
@@ -13,11 +13,11 @@
  },
  "hcOnly": 0,
  "categories": {
-  "movement": 160,
+  "movement": 159,
   "dementia": 138,
-  "epilepsy": 78,
+  "epilepsy": 79,
   "als": 47,
-  "neuromuscular": 171,
+  "neuromuscular": 172,
   "ms": 104,
   "braintumour": 122,
   "stroke": 190,
@@ -26,11 +26,11 @@
   "injury": 30,
   "generalneuro": 20,
   "sleep": 31,
-  "neuroinfect": 22
+  "neuroinfect": 21
  },
  "kinds": {
-  "treat": 419,
-  "obs": 545,
+  "treat": 420,
+  "obs": 544,
   "support": 107,
   "diag": 22
  },

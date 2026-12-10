@@ -1,12 +1,12 @@
 {
- "built": "2026-12-08T21:35:05Z",
+ "built": "2026-12-10T00:18:56Z",
  "country": "France",
  "area": "rare",
- "studies": 2039,
- "registryTotal": 7377,
- "sites": 12435,
+ "studies": 2040,
+ "registryTotal": 7385,
+ "sites": 12437,
  "bySource": {
-  "ctgov": 1483,
+  "ctgov": 1484,
   "ctis": 556,
   "isrctn": 0,
   "drks": 0
@@ -19,11 +19,11 @@
   "raregeneral": 36,
   "rarecancer": 725,
   "blood": 480,
-  "lung": 234,
+  "lung": 236,
   "kidney": 115,
   "immune": 545,
   "skin": 306,
-  "digestive": 165,
+  "digestive": 166,
   "metabolic": 274,
   "infection": 110,
   "heart": 326,
@@ -31,7 +31,7 @@
  },
  "kinds": {
   "treat": 1212,
-  "obs": 504,
+  "obs": 505,
   "support": 223,
   "diag": 100
  },

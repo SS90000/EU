@@ -1,19 +1,19 @@
 {
- "built": "2026-12-08T21:37:30Z",
+ "built": "2026-12-10T00:21:31Z",
  "country": "Italy",
  "area": "neurology",
- "studies": 819,
- "registryTotal": 4601,
- "sites": 2772,
+ "studies": 821,
+ "registryTotal": 4607,
+ "sites": 2775,
  "bySource": {
-  "ctgov": 677,
-  "ctis": 138,
+  "ctgov": 680,
+  "ctis": 137,
   "isrctn": 4,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "stroke": 114,
+  "stroke": 115,
   "headache": 34,
   "ms": 72,
   "neuromuscular": 147,
@@ -23,16 +23,16 @@
   "epilepsy": 42,
   "braintumour": 82,
   "childneuro": 72,
-  "injury": 44,
+  "injury": 45,
   "sleep": 37,
   "neuroinfect": 16,
   "generalneuro": 7
  },
  "kinds": {
-  "treat": 413,
+  "treat": 414,
   "obs": 291,
   "support": 86,
-  "diag": 29
+  "diag": 30
  },
  "source": "ClinicalTrials.gov API v2"
 }
