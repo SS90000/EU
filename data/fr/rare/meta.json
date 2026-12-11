@@ -1,13 +1,13 @@
 {
- "built": "2026-12-10T00:18:56Z",
+ "built": "2026-12-11T02:55:46Z",
  "country": "France",
  "area": "rare",
- "studies": 2040,
- "registryTotal": 7385,
- "sites": 12437,
+ "studies": 2039,
+ "registryTotal": 7383,
+ "sites": 12419,
  "bySource": {
-  "ctgov": 1484,
-  "ctis": 556,
+  "ctgov": 1485,
+  "ctis": 554,
   "isrctn": 0,
   "drks": 0
  },
@@ -15,9 +15,9 @@
  "categories": {
   "rareneuro": 384,
   "musculoskeletal": 316,
-  "genetic": 834,
+  "genetic": 832,
   "raregeneral": 36,
-  "rarecancer": 725,
+  "rarecancer": 723,
   "blood": 480,
   "lung": 236,
   "kidney": 115,
@@ -26,14 +26,14 @@
   "digestive": 166,
   "metabolic": 274,
   "infection": 110,
-  "heart": 326,
+  "heart": 327,
   "eyeent": 116
  },
  "kinds": {
-  "treat": 1212,
+  "treat": 1210,
   "obs": 505,
   "support": 223,
-  "diag": 100
+  "diag": 101
  },
  "source": "ClinicalTrials.gov API v2"
 }

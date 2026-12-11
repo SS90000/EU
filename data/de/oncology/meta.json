@@ -1,13 +1,13 @@
 {
- "built": "2026-12-10T00:20:56Z",
+ "built": "2026-12-11T02:57:52Z",
  "country": "Germany",
  "area": "oncology",
- "studies": 2351,
- "registryTotal": 3146,
- "sites": 15687,
+ "studies": 2350,
+ "registryTotal": 3142,
+ "sites": 15708,
  "bySource": {
-  "ctgov": 1027,
-  "ctis": 426,
+  "ctgov": 1025,
+  "ctis": 427,
   "isrctn": 3,
   "drks": 895
  },
@@ -25,7 +25,7 @@
   "childhood": 108,
   "general": 242,
   "pancreas": 121,
-  "colorectal": 200,
+  "colorectal": 199,
   "liver": 158,
   "kidney": 46,
   "lung": 281,
@@ -39,7 +39,7 @@
   "mesothelioma": 2
  },
  "kinds": {
-  "treat": 1229,
+  "treat": 1228,
   "diag": 56,
   "obs": 879,
   "support": 187

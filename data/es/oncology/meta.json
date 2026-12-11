@@ -1,19 +1,19 @@
 {
- "built": "2026-12-10T00:22:02Z",
+ "built": "2026-12-11T02:59:05Z",
  "country": "Spain",
  "area": "oncology",
- "studies": 1830,
- "registryTotal": 3622,
- "sites": 13762,
+ "studies": 1825,
+ "registryTotal": 3621,
+ "sites": 13725,
  "bySource": {
-  "ctgov": 1213,
-  "ctis": 611,
+  "ctgov": 1212,
+  "ctis": 607,
   "isrctn": 6,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "lung": 330,
+  "lung": 329,
   "solid": 369,
   "general": 66,
   "skin": 97,
@@ -22,9 +22,9 @@
   "myeloma": 92,
   "prostate": 119,
   "leukemia": 215,
-  "breast": 237,
-  "lymphoma": 183,
-  "colorectal": 183,
+  "breast": 235,
+  "lymphoma": 182,
+  "colorectal": 182,
   "gyn": 157,
   "kidney": 42,
   "childhood": 66,
@@ -39,7 +39,7 @@
   "mesothelioma": 3
  },
  "kinds": {
-  "treat": 1559,
+  "treat": 1554,
   "obs": 167,
   "support": 83,
   "diag": 21

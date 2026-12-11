@@ -1,13 +1,13 @@
 {
- "built": "2026-12-10T00:21:31Z",
+ "built": "2026-12-11T02:58:31Z",
  "country": "Italy",
  "area": "oncology",
- "studies": 2200,
- "registryTotal": 4607,
- "sites": 12645,
+ "studies": 2196,
+ "registryTotal": 4604,
+ "sites": 12603,
  "bySource": {
-  "ctgov": 1632,
-  "ctis": 559,
+  "ctgov": 1630,
+  "ctis": 557,
   "isrctn": 9,
   "drks": 0
  },
@@ -15,17 +15,17 @@
  "categories": {
   "general": 127,
   "skin": 119,
-  "lymphoma": 219,
+  "lymphoma": 218,
   "solid": 195,
-  "colorectal": 205,
+  "colorectal": 204,
   "headneck": 87,
   "sarcoma": 81,
   "myeloma": 78,
   "leukemia": 233,
   "prostate": 135,
   "gyn": 225,
-  "breast": 270,
-  "lung": 320,
+  "breast": 269,
+  "lung": 319,
   "liver": 119,
   "kidney": 55,
   "childhood": 84,
@@ -39,9 +39,9 @@
   "germcell": 8
  },
  "kinds": {
-  "treat": 1367,
-  "obs": 666,
-  "support": 104,
+  "treat": 1365,
+  "obs": 665,
+  "support": 103,
   "diag": 63
  },
  "source": "ClinicalTrials.gov API v2"
