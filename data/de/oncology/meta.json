@@ -1,37 +1,37 @@
 {
- "built": "2026-12-11T02:57:52Z",
+ "built": "2026-12-12T02:48:01Z",
  "country": "Germany",
  "area": "oncology",
- "studies": 2350,
- "registryTotal": 3142,
- "sites": 15708,
+ "studies": 2351,
+ "registryTotal": 3145,
+ "sites": 15634,
  "bySource": {
   "ctgov": 1025,
-  "ctis": 427,
+  "ctis": 428,
   "isrctn": 3,
   "drks": 895
  },
  "hcOnly": 0,
  "categories": {
-  "headneck": 139,
-  "prostate": 187,
-  "skin": 151,
+  "headneck": 140,
+  "prostate": 188,
+  "skin": 150,
   "breast": 253,
   "sarcoma": 83,
   "lymphoma": 176,
-  "solid": 150,
+  "solid": 151,
   "myeloma": 86,
-  "leukemia": 226,
+  "leukemia": 224,
   "childhood": 108,
   "general": 242,
   "pancreas": 121,
   "colorectal": 199,
   "liver": 158,
   "kidney": 46,
-  "lung": 281,
+  "lung": 280,
   "neuroendocrine": 37,
   "upperGI": 136,
-  "bladder": 95,
+  "bladder": 96,
   "gyn": 152,
   "brain": 162,
   "germcell": 13,
@@ -39,10 +39,10 @@
   "mesothelioma": 2
  },
  "kinds": {
-  "treat": 1228,
+  "treat": 1229,
   "diag": 56,
-  "obs": 879,
-  "support": 187
+  "obs": 878,
+  "support": 188
  },
  "source": "ClinicalTrials.gov API v2"
 }
