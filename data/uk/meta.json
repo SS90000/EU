@@ -1,7 +1,7 @@
 {
- "built": "2026-12-12T02:49:46Z",
+ "built": "2026-12-13T01:27:58Z",
  "country": "United Kingdom",
- "studies": 4362,
+ "studies": 4361,
  "registryTotal": 3228,
  "areas": {
   "oncology": {
@@ -13,8 +13,8 @@
    "sites": 2237
   },
   "other": {
-   "studies": 2710,
-   "sites": 10979
+   "studies": 2709,
+   "sites": 10945
   },
   "rare": {
    "studies": 880,
@@ -29,7 +29,7 @@
   "SUSPENDED": 87
  },
  "otherRegistries": {
-  "isrctn": 1134
+  "isrctn": 1133
  },
  "source": "ClinicalTrials.gov API v2; ISRCTN"
 }

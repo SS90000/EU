@@ -1,25 +1,25 @@
 {
- "built": "2026-12-12T02:48:01Z",
+ "built": "2026-12-13T01:26:24Z",
  "country": "Germany",
  "area": "rare",
- "studies": 1595,
+ "studies": 1596,
  "registryTotal": 3145,
- "sites": 8843,
+ "sites": 8844,
  "bySource": {
   "ctgov": 783,
   "ctis": 472,
   "isrctn": 3,
-  "drks": 337
+  "drks": 338
  },
  "hcOnly": 0,
  "categories": {
-  "rarecancer": 576,
+  "rarecancer": 577,
   "genetic": 623,
   "blood": 326,
   "immune": 391,
   "skin": 182,
   "musculoskeletal": 193,
-  "rareneuro": 308,
+  "rareneuro": 309,
   "digestive": 121,
   "infection": 75,
   "lung": 170,
@@ -32,7 +32,7 @@
  "kinds": {
   "treat": 979,
   "diag": 17,
-  "obs": 546,
+  "obs": 547,
   "support": 53
  },
  "source": "ClinicalTrials.gov API v2"

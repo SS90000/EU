@@ -1,20 +1,20 @@
 {
- "built": "2026-12-12T02:49:46Z",
+ "built": "2026-12-13T01:27:58Z",
  "country": "United Kingdom",
  "area": "other",
- "studies": 2710,
+ "studies": 2709,
  "registryTotal": 3228,
- "sites": 10979,
+ "sites": 10945,
  "bySource": {
   "ctgov": 1920,
   "ctis": 0,
-  "isrctn": 790,
+  "isrctn": 789,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
   "immune": 279,
-  "musculoskeletal": 354,
+  "musculoskeletal": 353,
   "pain": 315,
   "mental": 270,
   "general": 250,
@@ -33,7 +33,7 @@
  },
  "kinds": {
   "obs": 897,
-  "support": 643,
+  "support": 642,
   "treat": 1130,
   "diag": 40
  },
