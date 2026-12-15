@@ -1,41 +1,41 @@
 {
- "built": "2026-12-14T01:17:36Z",
+ "built": "2026-12-15T06:59:16Z",
  "country": "Germany",
  "area": "other",
- "studies": 5980,
- "registryTotal": 3145,
- "sites": 19015,
+ "studies": 5997,
+ "registryTotal": 3150,
+ "sites": 19074,
  "bySource": {
-  "ctgov": 1798,
-  "ctis": 651,
+  "ctgov": 1801,
+  "ctis": 650,
   "isrctn": 17,
-  "drks": 3514
+  "drks": 3529
  },
  "hcOnly": 0,
  "categories": {
-  "eyeent": 354,
-  "immune": 531,
-  "skin": 427,
-  "pain": 812,
+  "eyeent": 357,
+  "immune": 534,
+  "skin": 429,
+  "pain": 814,
   "lung": 462,
-  "kidney": 300,
+  "kidney": 301,
   "women": 343,
   "infection": 496,
-  "heart": 1020,
+  "heart": 1026,
   "digestive": 343,
-  "musculoskeletal": 761,
-  "genetic": 554,
+  "musculoskeletal": 765,
+  "genetic": 555,
   "blood": 176,
-  "metabolic": 574,
+  "metabolic": 575,
   "healthy": 268,
-  "general": 918,
-  "mental": 663
+  "general": 920,
+  "mental": 664
  },
  "kinds": {
-  "treat": 2132,
-  "obs": 2909,
+  "treat": 2138,
+  "obs": 2919,
   "support": 847,
-  "diag": 92
+  "diag": 93
  },
  "source": "ClinicalTrials.gov API v2"
 }

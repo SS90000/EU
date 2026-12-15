@@ -1,27 +1,27 @@
 {
- "built": "2026-12-14T01:15:32Z",
+ "built": "2026-12-15T06:57:21Z",
  "country": "France",
  "area": "other",
- "studies": 5248,
- "registryTotal": 7386,
- "sites": 21541,
+ "studies": 5250,
+ "registryTotal": 7395,
+ "sites": 21537,
  "bySource": {
-  "ctgov": 4521,
-  "ctis": 714,
+  "ctgov": 4525,
+  "ctis": 712,
   "isrctn": 13,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "mental": 573,
-  "digestive": 438,
+  "mental": 574,
+  "digestive": 437,
   "heart": 921,
   "lung": 609,
-  "women": 516,
-  "pain": 869,
-  "skin": 574,
-  "kidney": 406,
-  "infection": 582,
+  "women": 518,
+  "pain": 871,
+  "skin": 575,
+  "kidney": 408,
+  "infection": 583,
   "eyeent": 346,
   "immune": 648,
   "musculoskeletal": 830,
@@ -29,13 +29,13 @@
   "blood": 237,
   "metabolic": 535,
   "general": 394,
-  "healthy": 140
+  "healthy": 141
  },
  "kinds": {
-  "treat": 1995,
-  "obs": 1709,
+  "treat": 1991,
+  "obs": 1714,
   "support": 1231,
-  "diag": 313
+  "diag": 314
  },
  "source": "ClinicalTrials.gov API v2"
 }

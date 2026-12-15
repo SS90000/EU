@@ -1,37 +1,37 @@
 {
- "built": "2026-12-14T01:17:36Z",
+ "built": "2026-12-15T06:59:16Z",
  "country": "Germany",
- "studies": 9209,
- "registryTotal": 3145,
+ "studies": 9233,
+ "registryTotal": 3150,
  "areas": {
   "oncology": {
-   "studies": 2351,
-   "sites": 15634
+   "studies": 2356,
+   "sites": 15633
   },
   "neurology": {
-   "studies": 1097,
-   "sites": 4242
+   "studies": 1099,
+   "sites": 4244
   },
   "other": {
-   "studies": 5980,
-   "sites": 19015
+   "studies": 5997,
+   "sites": 19074
   },
   "rare": {
-   "studies": 1596,
-   "sites": 8844
+   "studies": 1599,
+   "sites": 8841
   }
  },
  "hcOnly": 0,
  "hcNoRegistry": null,
  "notIncluded": {
-  "ACTIVE_NOT_RECRUITING": 1771,
-  "ENROLLING_BY_INVITATION": 143,
-  "SUSPENDED": 56
+  "ACTIVE_NOT_RECRUITING": 1770,
+  "ENROLLING_BY_INVITATION": 142,
+  "SUSPENDED": 57
  },
  "otherRegistries": {
-  "ctis": 1193,
+  "ctis": 1192,
   "isrctn": 23,
-  "drks": 4848
+  "drks": 4868
  },
  "source": "ClinicalTrials.gov API v2; EU CTIS; ISRCTN; DRKS (German Clinical Trials Register, CC BY 4.0)"
 }

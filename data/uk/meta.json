@@ -1,30 +1,30 @@
 {
- "built": "2026-12-14T01:19:36Z",
+ "built": "2026-12-15T07:00:51Z",
  "country": "United Kingdom",
- "studies": 4361,
- "registryTotal": 3228,
+ "studies": 4366,
+ "registryTotal": 3233,
  "areas": {
   "oncology": {
-   "studies": 1164,
-   "sites": 6527
+   "studies": 1169,
+   "sites": 6548
   },
   "neurology": {
-   "studies": 612,
+   "studies": 611,
    "sites": 2237
   },
   "other": {
-   "studies": 2709,
-   "sites": 10945
+   "studies": 2710,
+   "sites": 10944
   },
   "rare": {
-   "studies": 880,
-   "sites": 4111
+   "studies": 882,
+   "sites": 4122
   }
  },
  "hcOnly": 0,
  "hcNoRegistry": null,
  "notIncluded": {
-  "ACTIVE_NOT_RECRUITING": 1881,
+  "ACTIVE_NOT_RECRUITING": 1880,
   "ENROLLING_BY_INVITATION": 199,
   "SUSPENDED": 87
  },
