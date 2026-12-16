@@ -1,24 +1,24 @@
 {
- "built": "2026-12-15T06:57:21Z",
+ "built": "2026-12-16T04:32:38Z",
  "country": "France",
  "area": "rare",
- "studies": 2036,
- "registryTotal": 7395,
- "sites": 12400,
+ "studies": 2032,
+ "registryTotal": 7398,
+ "sites": 12368,
  "bySource": {
-  "ctgov": 1483,
-  "ctis": 553,
+  "ctgov": 1480,
+  "ctis": 552,
   "isrctn": 0,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
   "rareneuro": 382,
-  "musculoskeletal": 316,
-  "genetic": 834,
-  "raregeneral": 36,
-  "rarecancer": 720,
-  "blood": 479,
+  "musculoskeletal": 315,
+  "genetic": 833,
+  "raregeneral": 35,
+  "rarecancer": 716,
+  "blood": 476,
   "lung": 237,
   "kidney": 115,
   "immune": 544,
@@ -30,7 +30,7 @@
   "eyeent": 116
  },
  "kinds": {
-  "treat": 1207,
+  "treat": 1203,
   "obs": 507,
   "support": 221,
   "diag": 101
