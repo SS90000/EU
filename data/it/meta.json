@@ -1,35 +1,35 @@
 {
- "built": "2026-12-16T04:35:22Z",
+ "built": "2026-12-16T19:35:13Z",
  "country": "Italy",
- "studies": 5876,
- "registryTotal": 4614,
+ "studies": 5881,
+ "registryTotal": 4620,
  "areas": {
   "oncology": {
-   "studies": 2196,
-   "sites": 12601
+   "studies": 2198,
+   "sites": 12604
   },
   "neurology": {
-   "studies": 823,
-   "sites": 2796
+   "studies": 821,
+   "sites": 2794
   },
   "other": {
-   "studies": 3008,
-   "sites": 10952
+   "studies": 3012,
+   "sites": 10964
   },
   "rare": {
-   "studies": 1541,
-   "sites": 8183
+   "studies": 1539,
+   "sites": 8182
   }
  },
  "hcOnly": 0,
  "hcNoRegistry": null,
  "notIncluded": {
-  "ACTIVE_NOT_RECRUITING": 1925,
-  "ENROLLING_BY_INVITATION": 191,
+  "ACTIVE_NOT_RECRUITING": 1924,
+  "ENROLLING_BY_INVITATION": 192,
   "SUSPENDED": 49
  },
  "otherRegistries": {
-  "ctis": 1232,
+  "ctis": 1231,
   "isrctn": 30
  },
  "source": "ClinicalTrials.gov API v2; EU CTIS; ISRCTN"

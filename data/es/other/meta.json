@@ -1,12 +1,12 @@
 {
- "built": "2026-12-16T04:35:55Z",
+ "built": "2026-12-16T19:35:41Z",
  "country": "Spain",
  "area": "other",
- "studies": 2838,
- "registryTotal": 3645,
- "sites": 12299,
+ "studies": 2841,
+ "registryTotal": 3646,
+ "sites": 12342,
  "bySource": {
-  "ctgov": 2043,
+  "ctgov": 2046,
   "ctis": 765,
   "isrctn": 30,
   "drks": 0
@@ -16,10 +16,10 @@
   "pain": 373,
   "immune": 439,
   "skin": 315,
-  "eyeent": 250,
-  "blood": 142,
-  "genetic": 388,
-  "lung": 334,
+  "eyeent": 251,
+  "blood": 143,
+  "genetic": 389,
+  "lung": 335,
   "heart": 545,
   "musculoskeletal": 353,
   "digestive": 246,
@@ -27,14 +27,14 @@
   "healthy": 87,
   "kidney": 210,
   "metabolic": 380,
-  "infection": 250,
+  "infection": 251,
   "general": 149,
   "mental": 222
  },
  "kinds": {
-  "treat": 1916,
-  "support": 331,
-  "obs": 552,
+  "treat": 1917,
+  "support": 332,
+  "obs": 553,
   "diag": 39
  },
  "source": "ClinicalTrials.gov API v2"

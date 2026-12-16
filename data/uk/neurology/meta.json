@@ -1,12 +1,12 @@
 {
- "built": "2026-12-16T04:36:37Z",
+ "built": "2026-12-16T19:36:21Z",
  "country": "United Kingdom",
  "area": "neurology",
- "studies": 612,
- "registryTotal": 3238,
- "sites": 2239,
+ "studies": 611,
+ "registryTotal": 3239,
+ "sites": 2238,
  "bySource": {
-  "ctgov": 441,
+  "ctgov": 440,
   "ctis": 0,
   "isrctn": 171,
   "drks": 0
@@ -23,7 +23,7 @@
   "generalneuro": 7,
   "braintumour": 64,
   "headache": 12,
-  "neuromuscular": 89,
+  "neuromuscular": 88,
   "epilepsy": 36,
   "sleep": 17,
   "neuroinfect": 6
@@ -31,7 +31,7 @@
  "kinds": {
   "support": 122,
   "obs": 215,
-  "treat": 269,
+  "treat": 268,
   "diag": 6
  },
  "source": "ClinicalTrials.gov API v2"
