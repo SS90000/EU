@@ -1,35 +1,35 @@
 {
- "built": "2026-12-16T19:36:21Z",
+ "built": "2026-12-17T16:05:58Z",
  "country": "United Kingdom",
- "studies": 4374,
- "registryTotal": 3239,
+ "studies": 4376,
+ "registryTotal": 3237,
  "areas": {
   "oncology": {
-   "studies": 1165,
-   "sites": 6547
+   "studies": 1163,
+   "sites": 6541
   },
   "neurology": {
-   "studies": 611,
-   "sites": 2238
+   "studies": 610,
+   "sites": 2235
   },
   "other": {
-   "studies": 2722,
-   "sites": 10988
+   "studies": 2726,
+   "sites": 10986
   },
   "rare": {
-   "studies": 882,
-   "sites": 4144
+   "studies": 881,
+   "sites": 4142
   }
  },
  "hcOnly": 0,
  "hcNoRegistry": null,
  "notIncluded": {
-  "ACTIVE_NOT_RECRUITING": 1881,
+  "ACTIVE_NOT_RECRUITING": 1882,
   "ENROLLING_BY_INVITATION": 199,
   "SUSPENDED": 87
  },
  "otherRegistries": {
-  "isrctn": 1135
+  "isrctn": 1139
  },
  "source": "ClinicalTrials.gov API v2; ISRCTN"
 }

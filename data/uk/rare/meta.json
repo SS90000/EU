@@ -1,25 +1,25 @@
 {
- "built": "2026-12-16T19:36:21Z",
+ "built": "2026-12-17T16:05:58Z",
  "country": "United Kingdom",
  "area": "rare",
- "studies": 882,
- "registryTotal": 3239,
- "sites": 4144,
+ "studies": 881,
+ "registryTotal": 3237,
+ "sites": 4142,
  "bySource": {
-  "ctgov": 776,
+  "ctgov": 774,
   "ctis": 0,
-  "isrctn": 106,
+  "isrctn": 107,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "rareneuro": 170,
+  "rareneuro": 169,
   "eyeent": 44,
   "genetic": 269,
-  "rarecancer": 304,
-  "musculoskeletal": 135,
+  "rarecancer": 302,
+  "musculoskeletal": 134,
   "raregeneral": 25,
-  "skin": 130,
+  "skin": 131,
   "heart": 159,
   "immune": 259,
   "kidney": 55,
@@ -27,10 +27,10 @@
   "digestive": 94,
   "infection": 40,
   "metabolic": 139,
-  "blood": 243
+  "blood": 241
  },
  "kinds": {
-  "treat": 578,
+  "treat": 577,
   "support": 52,
   "obs": 246,
   "diag": 6

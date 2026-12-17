@@ -1,36 +1,36 @@
 {
- "built": "2026-12-16T19:35:41Z",
+ "built": "2026-12-17T16:05:07Z",
  "country": "Spain",
- "studies": 5194,
- "registryTotal": 3646,
+ "studies": 5198,
+ "registryTotal": 3645,
  "areas": {
   "oncology": {
-   "studies": 1828,
-   "sites": 13785
+   "studies": 1829,
+   "sites": 13811
   },
   "neurology": {
-   "studies": 627,
-   "sites": 2390
+   "studies": 626,
+   "sites": 2389
   },
   "other": {
-   "studies": 2841,
-   "sites": 12342
+   "studies": 2844,
+   "sites": 12352
   },
   "rare": {
    "studies": 1295,
-   "sites": 7408
+   "sites": 7390
   }
  },
  "hcOnly": 0,
  "hcNoRegistry": null,
  "notIncluded": {
-  "ACTIVE_NOT_RECRUITING": 2059,
+  "ACTIVE_NOT_RECRUITING": 2064,
   "ENROLLING_BY_INVITATION": 218,
   "SUSPENDED": 54
  },
  "otherRegistries": {
-  "ctis": 1507,
-  "isrctn": 41
+  "ctis": 1511,
+  "isrctn": 42
  },
  "source": "ClinicalTrials.gov API v2; EU CTIS; ISRCTN"
 }

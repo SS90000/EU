@@ -1,13 +1,13 @@
 {
- "built": "2026-12-16T19:35:41Z",
+ "built": "2026-12-17T16:05:07Z",
  "country": "Spain",
  "area": "neurology",
- "studies": 627,
- "registryTotal": 3646,
- "sites": 2390,
+ "studies": 626,
+ "registryTotal": 3645,
+ "sites": 2389,
  "bySource": {
-  "ctgov": 472,
-  "ctis": 149,
+  "ctgov": 470,
+  "ctis": 150,
   "isrctn": 6,
   "drks": 0
  },
@@ -19,8 +19,8 @@
   "headache": 25,
   "ms": 42,
   "epilepsy": 32,
-  "neuromuscular": 111,
-  "braintumour": 50,
+  "neuromuscular": 112,
+  "braintumour": 49,
   "als": 24,
   "childneuro": 38,
   "injury": 32,
@@ -29,7 +29,7 @@
   "neuroinfect": 5
  },
  "kinds": {
-  "treat": 463,
+  "treat": 462,
   "obs": 106,
   "support": 52,
   "diag": 6
