@@ -1,19 +1,19 @@
 {
- "built": "2026-12-17T16:05:58Z",
+ "built": "2026-12-18T16:05:14Z",
  "country": "United Kingdom",
  "area": "rare",
- "studies": 881,
- "registryTotal": 3237,
- "sites": 4142,
+ "studies": 882,
+ "registryTotal": 3238,
+ "sites": 4147,
  "bySource": {
   "ctgov": 774,
   "ctis": 0,
-  "isrctn": 107,
+  "isrctn": 108,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "rareneuro": 169,
+  "rareneuro": 170,
   "eyeent": 44,
   "genetic": 269,
   "rarecancer": 302,
@@ -30,7 +30,7 @@
   "blood": 241
  },
  "kinds": {
-  "treat": 577,
+  "treat": 578,
   "support": 52,
   "obs": 246,
   "diag": 6

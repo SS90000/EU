@@ -1,20 +1,20 @@
 {
- "built": "2026-12-17T16:05:58Z",
+ "built": "2026-12-18T16:05:14Z",
  "country": "United Kingdom",
  "area": "oncology",
- "studies": 1163,
- "registryTotal": 3237,
- "sites": 6541,
+ "studies": 1166,
+ "registryTotal": 3238,
+ "sites": 6555,
  "bySource": {
-  "ctgov": 946,
+  "ctgov": 948,
   "ctis": 0,
-  "isrctn": 217,
+  "isrctn": 218,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
   "general": 91,
-  "headneck": 58,
+  "headneck": 60,
   "childhood": 53,
   "prostate": 122,
   "leukemia": 113,
@@ -28,7 +28,7 @@
   "myeloma": 56,
   "bladder": 47,
   "neuroendocrine": 13,
-  "breast": 131,
+  "breast": 132,
   "lymphoma": 109,
   "liver": 55,
   "gyn": 93,
@@ -39,8 +39,8 @@
   "thyroid": 9
  },
  "kinds": {
-  "obs": 294,
-  "treat": 734,
+  "obs": 295,
+  "treat": 736,
   "support": 104,
   "diag": 31
  },

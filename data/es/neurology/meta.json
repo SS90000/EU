@@ -1,13 +1,13 @@
 {
- "built": "2026-12-17T16:05:07Z",
+ "built": "2026-12-18T16:04:20Z",
  "country": "Spain",
  "area": "neurology",
- "studies": 626,
+ "studies": 623,
  "registryTotal": 3645,
- "sites": 2389,
+ "sites": 2377,
  "bySource": {
-  "ctgov": 470,
-  "ctis": 150,
+  "ctgov": 468,
+  "ctis": 149,
   "isrctn": 6,
   "drks": 0
  },
@@ -17,19 +17,19 @@
   "movement": 65,
   "stroke": 94,
   "headache": 25,
-  "ms": 42,
+  "ms": 41,
   "epilepsy": 32,
-  "neuromuscular": 112,
+  "neuromuscular": 111,
   "braintumour": 49,
   "als": 24,
   "childneuro": 38,
   "injury": 32,
-  "sleep": 36,
+  "sleep": 35,
   "generalneuro": 8,
   "neuroinfect": 5
  },
  "kinds": {
-  "treat": 462,
+  "treat": 459,
   "obs": 106,
   "support": 52,
   "diag": 6
