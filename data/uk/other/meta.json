@@ -1,10 +1,10 @@
 {
- "built": "2026-12-18T16:05:14Z",
+ "built": "2026-12-19T15:14:55Z",
  "country": "United Kingdom",
  "area": "other",
  "studies": 2730,
  "registryTotal": 3238,
- "sites": 10986,
+ "sites": 10977,
  "bySource": {
   "ctgov": 1931,
   "ctis": 0,
@@ -17,7 +17,7 @@
   "musculoskeletal": 358,
   "pain": 314,
   "mental": 270,
-  "general": 253,
+  "general": 252,
   "women": 270,
   "heart": 579,
   "metabolic": 373,
@@ -26,14 +26,14 @@
   "eyeent": 177,
   "genetic": 277,
   "skin": 245,
-  "lung": 293,
+  "lung": 294,
   "blood": 108,
   "kidney": 169,
   "healthy": 150
  },
  "kinds": {
-  "obs": 904,
-  "support": 646,
+  "obs": 905,
+  "support": 645,
   "treat": 1139,
   "diag": 41
  },

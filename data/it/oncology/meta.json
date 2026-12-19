@@ -1,13 +1,13 @@
 {
- "built": "2026-12-18T16:03:47Z",
+ "built": "2026-12-19T15:13:50Z",
  "country": "Italy",
  "area": "oncology",
- "studies": 2198,
+ "studies": 2197,
  "registryTotal": 4626,
- "sites": 12570,
+ "sites": 12561,
  "bySource": {
   "ctgov": 1636,
-  "ctis": 553,
+  "ctis": 552,
   "isrctn": 9,
   "drks": 0
  },
@@ -23,7 +23,7 @@
   "myeloma": 75,
   "leukemia": 229,
   "prostate": 139,
-  "gyn": 225,
+  "gyn": 224,
   "breast": 269,
   "lung": 323,
   "liver": 118,
@@ -39,7 +39,7 @@
   "germcell": 8
  },
  "kinds": {
-  "treat": 1362,
+  "treat": 1361,
   "obs": 668,
   "support": 105,
   "diag": 63

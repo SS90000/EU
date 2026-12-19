@@ -1,14 +1,14 @@
 {
- "built": "2026-12-18T16:05:14Z",
+ "built": "2026-12-19T15:14:55Z",
  "country": "United Kingdom",
  "area": "oncology",
- "studies": 1166,
+ "studies": 1165,
  "registryTotal": 3238,
- "sites": 6555,
+ "sites": 6553,
  "bySource": {
   "ctgov": 948,
   "ctis": 0,
-  "isrctn": 218,
+  "isrctn": 217,
   "drks": 0
  },
  "hcOnly": 0,
@@ -16,7 +16,7 @@
   "general": 91,
   "headneck": 60,
   "childhood": 53,
-  "prostate": 122,
+  "prostate": 121,
   "leukemia": 113,
   "brain": 75,
   "lung": 184,
@@ -41,7 +41,7 @@
  "kinds": {
   "obs": 295,
   "treat": 736,
-  "support": 104,
+  "support": 103,
   "diag": 31
  },
  "source": "ClinicalTrials.gov API v2"

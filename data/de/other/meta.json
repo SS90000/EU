@@ -1,24 +1,24 @@
 {
- "built": "2026-12-18T16:03:07Z",
+ "built": "2026-12-19T15:13:21Z",
  "country": "Germany",
  "area": "other",
  "studies": 6010,
  "registryTotal": 3148,
- "sites": 19160,
+ "sites": 19158,
  "bySource": {
   "ctgov": 1799,
-  "ctis": 648,
+  "ctis": 649,
   "isrctn": 16,
-  "drks": 3547
+  "drks": 3546
  },
  "hcOnly": 0,
  "categories": {
   "eyeent": 357,
-  "immune": 534,
+  "immune": 535,
   "skin": 431,
   "pain": 815,
   "lung": 466,
-  "kidney": 303,
+  "kidney": 302,
   "women": 349,
   "infection": 498,
   "heart": 1026,
@@ -27,13 +27,13 @@
   "genetic": 556,
   "blood": 177,
   "metabolic": 577,
-  "healthy": 269,
-  "general": 922,
-  "mental": 663
+  "healthy": 268,
+  "general": 924,
+  "mental": 662
  },
  "kinds": {
-  "treat": 2133,
-  "obs": 2935,
+  "treat": 2134,
+  "obs": 2934,
   "support": 850,
   "diag": 92
  },
