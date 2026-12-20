@@ -1,13 +1,13 @@
 {
- "built": "2026-12-19T15:14:16Z",
+ "built": "2026-12-20T15:27:40Z",
  "country": "Spain",
  "area": "other",
- "studies": 2849,
+ "studies": 2848,
  "registryTotal": 3645,
- "sites": 12383,
+ "sites": 12377,
  "bySource": {
   "ctgov": 2047,
-  "ctis": 771,
+  "ctis": 770,
   "isrctn": 31,
   "drks": 0
  },
@@ -20,7 +20,7 @@
   "blood": 143,
   "genetic": 388,
   "lung": 336,
-  "heart": 544,
+  "heart": 543,
   "musculoskeletal": 354,
   "digestive": 246,
   "women": 296,
@@ -32,7 +32,7 @@
   "mental": 222
  },
  "kinds": {
-  "treat": 1921,
+  "treat": 1920,
   "support": 333,
   "obs": 556,
   "diag": 39

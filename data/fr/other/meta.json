@@ -1,13 +1,13 @@
 {
- "built": "2026-12-19T15:11:27Z",
+ "built": "2026-12-20T15:24:23Z",
  "country": "France",
  "area": "other",
- "studies": 5269,
+ "studies": 5268,
  "registryTotal": 7406,
- "sites": 21634,
+ "sites": 21628,
  "bySource": {
   "ctgov": 4537,
-  "ctis": 718,
+  "ctis": 717,
   "isrctn": 14,
   "drks": 0
  },
@@ -15,7 +15,7 @@
  "categories": {
   "mental": 577,
   "digestive": 440,
-  "heart": 925,
+  "heart": 924,
   "lung": 612,
   "women": 520,
   "pain": 876,
@@ -32,7 +32,7 @@
   "healthy": 142
  },
  "kinds": {
-  "treat": 2000,
+  "treat": 1999,
   "obs": 1720,
   "support": 1233,
   "diag": 316

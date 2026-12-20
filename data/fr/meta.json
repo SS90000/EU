@@ -1,7 +1,7 @@
 {
- "built": "2026-12-19T15:11:27Z",
+ "built": "2026-12-20T15:24:23Z",
  "country": "France",
- "studies": 8893,
+ "studies": 8892,
  "registryTotal": 7406,
  "areas": {
   "oncology": {
@@ -13,8 +13,8 @@
    "sites": 4824
   },
   "other": {
-   "studies": 5269,
-   "sites": 21634
+   "studies": 5268,
+   "sites": 21628
   },
   "rare": {
    "studies": 2026,
@@ -29,7 +29,7 @@
   "SUSPENDED": 71
  },
  "otherRegistries": {
-  "ctis": 1467,
+  "ctis": 1466,
   "isrctn": 20
  },
  "source": "ClinicalTrials.gov API v2; EU CTIS; ISRCTN"
