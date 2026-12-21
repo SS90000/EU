@@ -1,13 +1,13 @@
 {
- "built": "2026-12-20T15:27:40Z",
+ "built": "2026-12-21T19:21:33Z",
  "country": "Spain",
  "area": "oncology",
- "studies": 1830,
+ "studies": 1829,
  "registryTotal": 3645,
- "sites": 13850,
+ "sites": 13842,
  "bySource": {
   "ctgov": 1213,
-  "ctis": 611,
+  "ctis": 610,
   "isrctn": 6,
   "drks": 0
  },
@@ -25,7 +25,7 @@
   "lymphoma": 182,
   "colorectal": 179,
   "solid": 369,
-  "gyn": 155,
+  "gyn": 154,
   "kidney": 42,
   "childhood": 64,
   "neuroendocrine": 22,
@@ -39,7 +39,7 @@
   "mesothelioma": 3
  },
  "kinds": {
-  "treat": 1556,
+  "treat": 1555,
   "obs": 170,
   "support": 83,
   "diag": 21

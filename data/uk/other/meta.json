@@ -1,26 +1,26 @@
 {
- "built": "2026-12-20T15:28:27Z",
+ "built": "2026-12-21T19:22:13Z",
  "country": "United Kingdom",
  "area": "other",
- "studies": 2730,
+ "studies": 2733,
  "registryTotal": 3238,
- "sites": 10977,
+ "sites": 10986,
  "bySource": {
   "ctgov": 1931,
   "ctis": 0,
-  "isrctn": 799,
+  "isrctn": 802,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
   "immune": 283,
   "musculoskeletal": 358,
-  "pain": 314,
+  "pain": 315,
   "mental": 270,
-  "general": 252,
+  "general": 253,
   "women": 270,
   "heart": 579,
-  "metabolic": 373,
+  "metabolic": 374,
   "digestive": 228,
   "infection": 226,
   "eyeent": 177,
@@ -28,13 +28,13 @@
   "skin": 245,
   "lung": 294,
   "blood": 108,
-  "kidney": 169,
+  "kidney": 170,
   "healthy": 150
  },
  "kinds": {
   "obs": 905,
-  "support": 645,
-  "treat": 1139,
+  "support": 646,
+  "treat": 1141,
   "diag": 41
  },
  "source": "ClinicalTrials.gov API v2"

@@ -1,20 +1,20 @@
 {
- "built": "2026-12-20T15:27:40Z",
+ "built": "2026-12-21T19:21:33Z",
  "country": "Spain",
- "studies": 5198,
+ "studies": 5196,
  "registryTotal": 3645,
  "areas": {
   "oncology": {
-   "studies": 1830,
-   "sites": 13850
+   "studies": 1829,
+   "sites": 13842
   },
   "neurology": {
    "studies": 620,
    "sites": 2347
   },
   "other": {
-   "studies": 2848,
-   "sites": 12377
+   "studies": 2847,
+   "sites": 12367
   },
   "rare": {
    "studies": 1293,
@@ -29,7 +29,7 @@
   "SUSPENDED": 54
  },
  "otherRegistries": {
-  "ctis": 1511,
+  "ctis": 1509,
   "isrctn": 42
  },
  "source": "ClinicalTrials.gov API v2; EU CTIS; ISRCTN"

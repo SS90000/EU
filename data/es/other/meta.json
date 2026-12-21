@@ -1,21 +1,21 @@
 {
- "built": "2026-12-20T15:27:40Z",
+ "built": "2026-12-21T19:21:33Z",
  "country": "Spain",
  "area": "other",
- "studies": 2848,
+ "studies": 2847,
  "registryTotal": 3645,
- "sites": 12377,
+ "sites": 12367,
  "bySource": {
   "ctgov": 2047,
-  "ctis": 770,
+  "ctis": 769,
   "isrctn": 31,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
   "pain": 377,
-  "immune": 439,
-  "skin": 316,
+  "immune": 438,
+  "skin": 315,
   "eyeent": 252,
   "blood": 143,
   "genetic": 388,
@@ -32,7 +32,7 @@
   "mental": 222
  },
  "kinds": {
-  "treat": 1920,
+  "treat": 1919,
   "support": 333,
   "obs": 556,
   "diag": 39
