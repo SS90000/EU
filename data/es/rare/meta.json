@@ -1,19 +1,19 @@
 {
- "built": "2026-12-23T16:54:13Z",
+ "built": "2026-12-24T16:50:00Z",
  "country": "Spain",
  "area": "rare",
- "studies": 1282,
+ "studies": 1280,
  "registryTotal": 3646,
- "sites": 7327,
+ "sites": 7325,
  "bySource": {
   "ctgov": 773,
   "ctis": 507,
-  "isrctn": 2,
+  "isrctn": 0,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "rareneuro": 220,
+  "rareneuro": 218,
   "heart": 200,
   "infection": 45,
   "genetic": 553,
@@ -30,7 +30,7 @@
   "raregeneral": 11
  },
  "kinds": {
-  "treat": 1085,
+  "treat": 1083,
   "obs": 159,
   "support": 33,
   "diag": 5

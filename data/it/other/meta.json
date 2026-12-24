@@ -1,41 +1,41 @@
 {
- "built": "2026-12-23T16:53:37Z",
+ "built": "2026-12-24T16:49:02Z",
  "country": "Italy",
  "area": "other",
- "studies": 3007,
+ "studies": 2990,
  "registryTotal": 4623,
- "sites": 10965,
+ "sites": 10941,
  "bySource": {
   "ctgov": 2437,
   "ctis": 553,
-  "isrctn": 17,
+  "isrctn": 0,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "lung": 301,
-  "women": 292,
-  "genetic": 502,
-  "eyeent": 186,
-  "immune": 418,
-  "musculoskeletal": 451,
+  "lung": 298,
+  "women": 290,
+  "genetic": 501,
+  "eyeent": 185,
+  "immune": 416,
+  "musculoskeletal": 447,
   "digestive": 327,
-  "pain": 349,
-  "heart": 703,
-  "skin": 313,
+  "pain": 348,
+  "heart": 702,
+  "skin": 311,
   "blood": 169,
   "metabolic": 424,
   "kidney": 218,
-  "mental": 168,
-  "infection": 271,
-  "healthy": 64,
-  "general": 165
+  "mental": 166,
+  "infection": 269,
+  "healthy": 62,
+  "general": 164
  },
  "kinds": {
-  "treat": 1457,
-  "support": 310,
-  "obs": 1157,
-  "diag": 83
+  "treat": 1453,
+  "obs": 1150,
+  "diag": 83,
+  "support": 304
  },
  "source": "ClinicalTrials.gov API v2"
 }

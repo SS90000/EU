@@ -1,16 +1,19 @@
-2026-12-23 16:53:38 UTC  Rare-disease name list: 24644 names
-2026-12-23 16:53:38 UTC  Registry reports 3646 open studies with a site in Spain
-2026-12-23 16:53:55 UTC  Downloaded 3646 study records; 0 detail files new or changed
-2026-12-23 16:53:56 UTC  CTIS: using today's download (4143 trials)
-2026-12-23 16:53:56 UTC  CTIS Spain: 1502 trials not on ClinicalTrials.gov (594 skipped as already there)
-2026-12-23 16:53:59 UTC  ISRCTN Spain: 227 of 227 ongoing records read; 41 added, 35 already on ClinicalTrials.gov or CTIS, 89 closed to recruitment, 62 list no site in Spain
-2026-12-23 16:54:10 UTC  Map positions: 10762 sites placed, 23 without a position (8 new place lookups)
-2026-12-23 16:54:13 UTC  Added 1543 trials from European registries: ctis 1502, isrctn 41
-2026-12-23 16:54:13 UTC  Left out (not open to new participants): ACTIVE_NOT_RECRUITING 2077, ENROLLING_BY_INVITATION 218, SUSPENDED 54
-2026-12-23 16:54:13 UTC  Most frequent rare-disease matches: multiple myeloma 157, systemic lupus erythematosus 84, acute myeloid leukemia 77, muscular dystrophy 70, myelodysplastic syndrome 62, amyloidosis 62, hemophilia 61, myasthenia gravis 60, follicular lymphoma 54, interstitial lung disease 53, scleroderma 46, pulmonary arterial hypertension 46, chronic lymphocytic leukemia 45, acute lymphoblastic leukemia 38, mantle cell lymphoma 36, hemophilia a 36, narcolepsy 35, duchenne muscular dystrophy 29, neuroblastoma 28, idiopathic pulmonary fibrosis 28, diffuse large b cell lymphoma 27, systemic sclerosis 25, myotonic dystrophy 25, small lymphocytic lymphoma 25, amyotrophic lateral sclerosis 24, glioblastoma 22, esophageal squamous cell carcinoma 21, cholangiocarcinoma 20, astrocytoma 20, immune thrombocytopenia 20, chronic myeloid leukemia 19, primary myelofibrosis 19, inflammatory myopathy 19, polycythemia 19, hemophilia b 19, thalassemia 18, down syndrome 18, b cell non hodgkin lymphoma 18, soft tissue sarcoma 18, hereditary angioedema 18
-2026-12-23 16:54:13 UTC  Filled in the region for 0 sites from their city
-2026-12-23 16:54:13 UTC  oncology: 1823 studies at 13850 sites; solid 369, lung 335, breast 238, leukemia 212, lymphoma 179, colorectal 178, gyn 154, prostate 121, skin 97, upperGI 94, pancreas 93, myeloma 90, bladder 82, liver 76, headneck 69, general 66, childhood 64, sarcoma 61, brain 58, kidney 42, neuroendocrine 21, thyroid 11, germcell 10, mesothelioma 3
-2026-12-23 16:54:13 UTC  neurology: 624 studies at 2351 sites; neuromuscular 112, dementia 111, stroke 93, movement 67, braintumour 49, ms 40, childneuro 37, injury 36, sleep 36, epilepsy 31, headache 25, als 23, generalneuro 8, neuroinfect 5
-2026-12-23 16:54:13 UTC  other: 2842 studies at 12361 sites; heart 541, immune 434, genetic 384, metabolic 383, pain 378, musculoskeletal 356, lung 337, skin 315, women 294, eyeent 254, infection 252, digestive 247, mental 222, kidney 211, general 150, blood 142, healthy 88
-2026-12-23 16:54:13 UTC  rare: 1282 studies at 7327 sites; genetic 553, rarecancer 520, immune 377, blood 350, rareneuro 220, heart 200, musculoskeletal 177, skin 161, metabolic 139, lung 137, digestive 97, kidney 69, infection 45, eyeent 38, raregeneral 11
-2026-12-23 16:54:13 UTC  Wrote 5189 studies; removed 8 closed studies
+2026-12-24 16:49:03 UTC  Rare-disease name list: 24644 names
+2026-12-24 16:49:03 UTC  Registry reports 3646 open studies with a site in Spain
+2026-12-24 16:49:26 UTC  Downloaded 3646 study records; 0 detail files new or changed
+2026-12-24 16:49:27 UTC  CTIS: using today's download (4143 trials)
+2026-12-24 16:49:27 UTC  CTIS Spain: 1499 trials not on ClinicalTrials.gov (593 skipped as already there)
+2026-12-24 16:49:27 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22Spain% failed (HTTP Error 503: Backend is unhealthy); retrying in 5s
+2026-12-24 16:49:32 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22Spain% failed (HTTP Error 503: Backend is unhealthy); retrying in 10s
+2026-12-24 16:49:42 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22Spain% failed (HTTP Error 503: Backend is unhealthy); retrying in 15s
+2026-12-24 16:49:57 UTC  ISRCTN step skipped (RuntimeError('https://www.isrctn.com/api/query/format/default?q=recruitmen did not respond'))
+2026-12-24 16:49:57 UTC  Map positions: 10487 sites placed, 15 without a position (0 new place lookups)
+2026-12-24 16:50:00 UTC  Added 1499 trials from European registries: ctis 1499
+2026-12-24 16:50:00 UTC  Left out (not open to new participants): ACTIVE_NOT_RECRUITING 2077, ENROLLING_BY_INVITATION 218, SUSPENDED 54
+2026-12-24 16:50:00 UTC  Most frequent rare-disease matches: multiple myeloma 157, systemic lupus erythematosus 84, acute myeloid leukemia 77, muscular dystrophy 68, myelodysplastic syndrome 62, amyloidosis 62, hemophilia 61, myasthenia gravis 60, follicular lymphoma 54, interstitial lung disease 53, scleroderma 46, pulmonary arterial hypertension 46, chronic lymphocytic leukemia 45, acute lymphoblastic leukemia 38, mantle cell lymphoma 36, hemophilia a 36, narcolepsy 35, neuroblastoma 28, idiopathic pulmonary fibrosis 28, duchenne muscular dystrophy 27, diffuse large b cell lymphoma 27, systemic sclerosis 25, myotonic dystrophy 25, small lymphocytic lymphoma 25, amyotrophic lateral sclerosis 24, glioblastoma 22, esophageal squamous cell carcinoma 21, cholangiocarcinoma 20, astrocytoma 20, immune thrombocytopenia 20, chronic myeloid leukemia 19, primary myelofibrosis 19, inflammatory myopathy 19, polycythemia 19, hemophilia b 19, thalassemia 18, down syndrome 18, b cell non hodgkin lymphoma 18, soft tissue sarcoma 18, hereditary angioedema 18
+2026-12-24 16:50:00 UTC  Filled in the region for 0 sites from their city
+2026-12-24 16:50:00 UTC  oncology: 1814 studies at 13806 sites; solid 367, lung 335, breast 238, leukemia 212, lymphoma 179, colorectal 178, gyn 154, prostate 120, skin 97, upperGI 92, pancreas 91, myeloma 90, bladder 82, liver 76, headneck 68, general 65, childhood 63, sarcoma 60, brain 58, kidney 42, neuroendocrine 21, thyroid 11, germcell 10, mesothelioma 3
+2026-12-24 16:50:00 UTC  neurology: 618 studies at 2336 sites; dementia 110, neuromuscular 110, stroke 92, movement 67, braintumour 49, ms 40, childneuro 36, sleep 36, injury 35, epilepsy 31, headache 25, als 23, generalneuro 8, neuroinfect 5
+2026-12-24 16:50:01 UTC  other: 2812 studies at 12136 sites; heart 538, immune 432, genetic 383, metabolic 381, pain 376, musculoskeletal 354, lung 333, skin 315, women 288, infection 252, eyeent 250, digestive 246, mental 215, kidney 210, general 148, blood 142, healthy 88
+2026-12-24 16:50:01 UTC  rare: 1280 studies at 7325 sites; genetic 553, rarecancer 520, immune 377, blood 350, rareneuro 218, heart 200, musculoskeletal 177, skin 161, metabolic 139, lung 137, digestive 97, kidney 69, infection 45, eyeent 38, raregeneral 11
+2026-12-24 16:50:01 UTC  Wrote 5145 studies; removed 45 closed studies
