@@ -1,19 +1,19 @@
 {
- "built": "2026-12-24T16:45:19Z",
+ "built": "2026-12-25T16:48:49Z",
  "country": "France",
  "area": "other",
- "studies": 5258,
+ "studies": 5257,
  "registryTotal": 7414,
- "sites": 21547,
+ "sites": 21546,
  "bySource": {
   "ctgov": 4543,
-  "ctis": 715,
+  "ctis": 714,
   "isrctn": 0,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "mental": 577,
+  "mental": 576,
   "digestive": 439,
   "women": 520,
   "pain": 876,
@@ -29,10 +29,10 @@
   "blood": 237,
   "metabolic": 537,
   "general": 391,
-  "healthy": 139
+  "healthy": 138
  },
  "kinds": {
-  "treat": 1997,
+  "treat": 1996,
   "obs": 1715,
   "support": 1230,
   "diag": 316

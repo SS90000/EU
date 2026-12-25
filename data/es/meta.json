@@ -1,12 +1,12 @@
 {
- "built": "2026-12-24T16:50:00Z",
+ "built": "2026-12-25T16:53:19Z",
  "country": "Spain",
- "studies": 5145,
+ "studies": 5144,
  "registryTotal": 3646,
  "areas": {
   "oncology": {
-   "studies": 1814,
-   "sites": 13806
+   "studies": 1813,
+   "sites": 13801
   },
   "neurology": {
    "studies": 618,
@@ -29,7 +29,7 @@
   "SUSPENDED": 54
  },
  "otherRegistries": {
-  "ctis": 1499
+  "ctis": 1498
  },
  "source": "ClinicalTrials.gov API v2; EU CTIS"
 }

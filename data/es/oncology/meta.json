@@ -1,19 +1,19 @@
 {
- "built": "2026-12-24T16:50:00Z",
+ "built": "2026-12-25T16:53:19Z",
  "country": "Spain",
  "area": "oncology",
- "studies": 1814,
+ "studies": 1813,
  "registryTotal": 3646,
- "sites": 13806,
+ "sites": 13801,
  "bySource": {
   "ctgov": 1211,
-  "ctis": 603,
+  "ctis": 602,
   "isrctn": 0,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "lung": 335,
+  "lung": 334,
   "general": 65,
   "skin": 97,
   "headneck": 68,
@@ -39,7 +39,7 @@
   "mesothelioma": 3
  },
  "kinds": {
-  "treat": 1545,
+  "treat": 1544,
   "obs": 167,
   "diag": 21,
   "support": 81

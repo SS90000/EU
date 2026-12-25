@@ -1,20 +1,20 @@
 {
- "built": "2026-12-24T16:45:19Z",
+ "built": "2026-12-25T16:48:49Z",
  "country": "France",
- "studies": 8866,
+ "studies": 8867,
  "registryTotal": 7414,
  "areas": {
   "oncology": {
-   "studies": 2557,
-   "sites": 19803
+   "studies": 2559,
+   "sites": 19809
   },
   "neurology": {
    "studies": 1303,
    "sites": 4821
   },
   "other": {
-   "studies": 5258,
-   "sites": 21547
+   "studies": 5257,
+   "sites": 21546
   },
   "rare": {
    "studies": 2020,
@@ -29,7 +29,7 @@
   "SUSPENDED": 71
  },
  "otherRegistries": {
-  "ctis": 1452
+  "ctis": 1453
  },
  "source": "ClinicalTrials.gov API v2; EU CTIS"
 }
