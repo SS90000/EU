@@ -1,15 +1,15 @@
 {
- "built": "2026-12-25T16:51:16Z",
+ "built": "2026-12-26T15:53:16Z",
  "country": "Germany",
  "area": "neurology",
- "studies": 1110,
+ "studies": 1111,
  "registryTotal": 3145,
- "sites": 4237,
+ "sites": 4238,
  "bySource": {
   "ctgov": 414,
   "ctis": 131,
   "isrctn": 0,
-  "drks": 565
+  "drks": 566
  },
  "hcOnly": 0,
  "categories": {
@@ -21,7 +21,7 @@
   "ms": 105,
   "braintumour": 124,
   "stroke": 193,
-  "headache": 35,
+  "headache": 36,
   "childneuro": 76,
   "injury": 30,
   "generalneuro": 21,
@@ -29,7 +29,7 @@
   "neuroinfect": 21
  },
  "kinds": {
-  "treat": 419,
+  "treat": 420,
   "obs": 559,
   "support": 110,
   "diag": 22

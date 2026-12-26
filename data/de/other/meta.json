@@ -1,15 +1,15 @@
 {
- "built": "2026-12-25T16:51:16Z",
+ "built": "2026-12-26T15:53:16Z",
  "country": "Germany",
  "area": "other",
- "studies": 6010,
+ "studies": 6012,
  "registryTotal": 3145,
- "sites": 19156,
+ "sites": 19159,
  "bySource": {
   "ctgov": 1797,
   "ctis": 649,
   "isrctn": 0,
-  "drks": 3564
+  "drks": 3566
  },
  "hcOnly": 0,
  "categories": {
@@ -19,7 +19,7 @@
   "pain": 812,
   "lung": 465,
   "kidney": 303,
-  "women": 349,
+  "women": 351,
   "infection": 500,
   "heart": 1028,
   "digestive": 343,
@@ -33,7 +33,7 @@
  },
  "kinds": {
   "treat": 2128,
-  "obs": 2948,
+  "obs": 2950,
   "support": 841,
   "diag": 93
  },
