@@ -1,16 +1,16 @@
 {
- "built": "2026-12-26T15:53:16Z",
+ "built": "2026-12-27T16:31:13Z",
  "country": "Germany",
- "studies": 9258,
+ "studies": 9259,
  "registryTotal": 3145,
  "areas": {
   "oncology": {
-   "studies": 2359,
-   "sites": 15520
+   "studies": 2360,
+   "sites": 15521
   },
   "neurology": {
-   "studies": 1111,
-   "sites": 4238
+   "studies": 1112,
+   "sites": 4239
   },
   "other": {
    "studies": 6012,
@@ -30,7 +30,7 @@
  },
  "otherRegistries": {
   "ctis": 1183,
-  "drks": 4930
+  "drks": 4931
  },
  "source": "ClinicalTrials.gov API v2; EU CTIS; DRKS (German Clinical Trials Register, CC BY 4.0)"
 }
