@@ -1,12 +1,12 @@
 {
- "built": "2026-12-27T16:34:26Z",
+ "built": "2026-12-28T20:23:48Z",
  "country": "United Kingdom",
  "area": "neurology",
- "studies": 438,
- "registryTotal": 3244,
- "sites": 1246,
+ "studies": 436,
+ "registryTotal": 3242,
+ "sites": 1234,
  "bySource": {
-  "ctgov": 438,
+  "ctgov": 436,
   "ctis": 0,
   "isrctn": 0,
   "drks": 0
@@ -14,12 +14,12 @@
  "hcOnly": 0,
  "categories": {
   "stroke": 61,
-  "dementia": 84,
-  "neuromuscular": 76,
+  "dementia": 82,
+  "neuromuscular": 75,
   "movement": 71,
   "braintumour": 47,
   "neuroinfect": 4,
-  "childneuro": 23,
+  "childneuro": 24,
   "epilepsy": 28,
   "ms": 29,
   "als": 27,
@@ -30,7 +30,7 @@
  },
  "kinds": {
   "obs": 169,
-  "treat": 200,
+  "treat": 198,
   "support": 63,
   "diag": 6
  },

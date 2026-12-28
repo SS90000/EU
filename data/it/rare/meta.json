@@ -1,39 +1,39 @@
 {
- "built": "2026-12-27T16:32:24Z",
+ "built": "2026-12-28T20:21:47Z",
  "country": "Italy",
  "area": "rare",
- "studies": 1525,
- "registryTotal": 4623,
- "sites": 8199,
+ "studies": 1528,
+ "registryTotal": 4628,
+ "sites": 8330,
  "bySource": {
-  "ctgov": 1029,
+  "ctgov": 1032,
   "ctis": 496,
   "isrctn": 0,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "lung": 139,
-  "genetic": 655,
+  "lung": 140,
+  "genetic": 654,
   "rareneuro": 284,
   "heart": 216,
   "infection": 69,
-  "rarecancer": 615,
+  "rarecancer": 618,
   "skin": 181,
-  "immune": 437,
-  "blood": 411,
-  "musculoskeletal": 232,
+  "immune": 440,
+  "blood": 413,
+  "musculoskeletal": 231,
   "digestive": 125,
-  "metabolic": 207,
-  "kidney": 83,
-  "eyeent": 56,
+  "metabolic": 208,
+  "kidney": 82,
+  "eyeent": 57,
   "raregeneral": 13
  },
  "kinds": {
   "treat": 1009,
-  "obs": 435,
-  "support": 56,
-  "diag": 25
+  "obs": 438,
+  "support": 57,
+  "diag": 24
  },
  "source": "ClinicalTrials.gov API v2"
 }

@@ -1,32 +1,32 @@
 {
- "built": "2026-12-27T16:28:35Z",
+ "built": "2026-12-28T20:17:59Z",
  "country": "France",
- "studies": 8867,
- "registryTotal": 7414,
+ "studies": 8877,
+ "registryTotal": 7424,
  "areas": {
   "oncology": {
-   "studies": 2559,
-   "sites": 19809
+   "studies": 2552,
+   "sites": 19760
   },
   "neurology": {
    "studies": 1303,
-   "sites": 4821
+   "sites": 4817
   },
   "other": {
-   "studies": 5257,
-   "sites": 21546
+   "studies": 5274,
+   "sites": 21584
   },
   "rare": {
-   "studies": 2020,
-   "sites": 12263
+   "studies": 2024,
+   "sites": 12251
   }
  },
  "hcOnly": 0,
  "hcNoRegistry": null,
  "notIncluded": {
-  "ACTIVE_NOT_RECRUITING": 2224,
-  "ENROLLING_BY_INVITATION": 118,
-  "SUSPENDED": 71
+  "ACTIVE_NOT_RECRUITING": 2233,
+  "ENROLLING_BY_INVITATION": 120,
+  "SUSPENDED": 72
  },
  "otherRegistries": {
   "ctis": 1453

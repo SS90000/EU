@@ -1,30 +1,30 @@
 {
- "built": "2026-12-27T16:32:24Z",
+ "built": "2026-12-28T20:21:47Z",
  "country": "Italy",
- "studies": 5834,
- "registryTotal": 4623,
+ "studies": 5839,
+ "registryTotal": 4628,
  "areas": {
   "oncology": {
-   "studies": 2181,
-   "sites": 12550
+   "studies": 2183,
+   "sites": 12667
   },
   "neurology": {
    "studies": 811,
    "sites": 2744
   },
   "other": {
-   "studies": 2990,
-   "sites": 10941
+   "studies": 2993,
+   "sites": 10951
   },
   "rare": {
-   "studies": 1525,
-   "sites": 8199
+   "studies": 1528,
+   "sites": 8330
   }
  },
  "hcOnly": 0,
  "hcNoRegistry": null,
  "notIncluded": {
-  "ACTIVE_NOT_RECRUITING": 1931,
+  "ACTIVE_NOT_RECRUITING": 1941,
   "ENROLLING_BY_INVITATION": 194,
   "SUSPENDED": 49
  },

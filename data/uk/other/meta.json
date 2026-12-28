@@ -1,41 +1,41 @@
 {
- "built": "2026-12-27T16:34:26Z",
+ "built": "2026-12-28T20:23:48Z",
  "country": "United Kingdom",
  "area": "other",
- "studies": 1936,
- "registryTotal": 3244,
- "sites": 6549,
+ "studies": 1941,
+ "registryTotal": 3242,
+ "sites": 6547,
  "bySource": {
-  "ctgov": 1936,
+  "ctgov": 1941,
   "ctis": 0,
   "isrctn": 0,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
-  "metabolic": 302,
+  "metabolic": 303,
   "immune": 240,
-  "heart": 482,
+  "heart": 484,
   "women": 206,
-  "genetic": 251,
+  "genetic": 253,
   "skin": 211,
   "blood": 99,
-  "musculoskeletal": 251,
-  "infection": 143,
-  "mental": 161,
+  "musculoskeletal": 253,
+  "infection": 142,
+  "mental": 162,
   "eyeent": 136,
-  "kidney": 136,
-  "pain": 194,
-  "digestive": 188,
+  "kidney": 134,
+  "pain": 196,
+  "digestive": 190,
   "general": 123,
   "lung": 237,
-  "healthy": 120
+  "healthy": 119
  },
  "kinds": {
-  "obs": 690,
+  "obs": 692,
   "treat": 841,
-  "support": 364,
-  "diag": 41
+  "support": 366,
+  "diag": 42
  },
  "source": "ClinicalTrials.gov API v2"
 }
