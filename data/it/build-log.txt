@@ -1,19 +1,19 @@
-2026-12-28 20:20:37 UTC  Rare-disease name list: 24644 names
-2026-12-28 20:20:38 UTC  Registry reports 4628 open studies with a site in Italy
-2026-12-28 20:21:13 UTC  Downloaded 4628 study records; 131 detail files new or changed
-2026-12-28 20:21:14 UTC  CTIS: using today's download (4141 trials)
-2026-12-28 20:21:14 UTC  CTIS Italy: 1211 trials not on ClinicalTrials.gov (465 skipped as already there)
-2026-12-28 20:21:14 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22Italy% failed (HTTP Error 503: Backend is unhealthy); retrying in 5s
-2026-12-28 20:21:19 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22Italy% failed (HTTP Error 503: Backend is unhealthy); retrying in 10s
-2026-12-28 20:21:29 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22Italy% failed (HTTP Error 503: Backend is unhealthy); retrying in 15s
-2026-12-28 20:21:44 UTC  ISRCTN step skipped (RuntimeError('https://www.isrctn.com/api/query/format/default?q=recruitmen did not respond'))
-2026-12-28 20:21:44 UTC  Map positions: 8456 sites placed, 25 without a position (0 new place lookups)
-2026-12-28 20:21:47 UTC  Added 1211 trials from European registries: ctis 1211
-2026-12-28 20:21:47 UTC  Left out (not open to new participants): ACTIVE_NOT_RECRUITING 1941, ENROLLING_BY_INVITATION 194, SUSPENDED 49
-2026-12-28 20:21:47 UTC  Most frequent rare-disease matches: multiple myeloma 133, muscular dystrophy 96, myasthenia gravis 78, amyloidosis 75, acute myeloid leukemia 63, follicular lymphoma 58, interstitial lung disease 57, systemic lupus erythematosus 53, amyotrophic lateral sclerosis 49, myelodysplastic syndrome 49, chronic lymphocytic leukemia 48, hemophilia 43, acute lymphoblastic leukemia 38, glioblastoma 37, narcolepsy 35, diffuse large b cell lymphoma 35, duchenne muscular dystrophy 35, mantle cell lymphoma 34, cholangiocarcinoma 33, scleroderma 32, primary myelofibrosis 31, pulmonary arterial hypertension 30, thalassemia 29, hemophilia a 28, small lymphocytic lymphoma 28, idiopathic pulmonary fibrosis 28, congenital adrenal hyperplasia 26, polycythemia 26, polycythemia vera 26, myotonic dystrophy 26, cardiogenic shock 25, juvenile idiopathic arthritis 24, marginal zone lymphoma 24, mastocytosis 24, spinal muscular atrophy 23, neuroblastoma 22, glycogen storage disease 20, liposarcoma 20, lynch syndrome 20, hodgkin lymphoma 19
-2026-12-28 20:21:47 UTC  Filled in the region for 0 sites from their city
-2026-12-28 20:21:47 UTC  oncology: 2183 studies at 12667 sites; lung 319, breast 268, leukemia 228, gyn 223, lymphoma 216, colorectal 200, solid 190, prostate 136, general 127, liver 119, skin 118, pancreas 113, upperGI 102, brain 94, bladder 87, headneck 85, childhood 85, sarcoma 78, myeloma 76, kidney 55, neuroendocrine 32, thyroid 26, mesothelioma 15, germcell 7
-2026-12-28 20:21:47 UTC  neurology: 811 studies at 2744 sites; neuromuscular 143, dementia 138, stroke 115, movement 108, braintumour 81, childneuro 70, ms 69, injury 45, epilepsy 42, als 39, sleep 36, headache 33, neuroinfect 16, generalneuro 7
-2026-12-28 20:21:47 UTC  other: 2993 studies at 10951 sites; heart 700, genetic 501, musculoskeletal 445, metabolic 424, immune 420, pain 349, digestive 328, skin 309, lung 298, women 291, infection 271, kidney 219, eyeent 186, blood 169, mental 166, general 164, healthy 63
-2026-12-28 20:21:48 UTC  rare: 1528 studies at 8330 sites; genetic 654, rarecancer 618, immune 440, blood 413, rareneuro 284, musculoskeletal 231, heart 216, metabolic 208, skin 181, lung 140, digestive 125, kidney 82, infection 69, eyeent 57, raregeneral 13
-2026-12-28 20:21:48 UTC  Wrote 5839 studies; removed 17 closed studies
+2026-12-29 17:36:01 UTC  Rare-disease name list: 24644 names
+2026-12-29 17:36:01 UTC  Registry reports 4629 open studies with a site in Italy
+2026-12-29 17:36:34 UTC  Downloaded 4629 study records; 16 detail files new or changed
+2026-12-29 17:36:34 UTC  CTIS: using today's download (4141 trials)
+2026-12-29 17:36:34 UTC  CTIS Italy: 1209 trials not on ClinicalTrials.gov (465 skipped as already there)
+2026-12-29 17:36:34 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22Italy% failed (HTTP Error 404: Not Found); retrying in 5s
+2026-12-29 17:36:40 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22Italy% failed (HTTP Error 404: Not Found); retrying in 10s
+2026-12-29 17:36:50 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22Italy% failed (HTTP Error 404: Not Found); retrying in 15s
+2026-12-29 17:37:05 UTC  ISRCTN step skipped (RuntimeError('https://www.isrctn.com/api/query/format/default?q=recruitmen did not respond'))
+2026-12-29 17:37:05 UTC  Map positions: 8451 sites placed, 25 without a position (0 new place lookups)
+2026-12-29 17:37:07 UTC  Added 1209 trials from European registries: ctis 1209
+2026-12-29 17:37:07 UTC  Left out (not open to new participants): ACTIVE_NOT_RECRUITING 1937, ENROLLING_BY_INVITATION 194, SUSPENDED 49
+2026-12-29 17:37:07 UTC  Most frequent rare-disease matches: multiple myeloma 133, muscular dystrophy 96, myasthenia gravis 78, amyloidosis 75, acute myeloid leukemia 65, follicular lymphoma 58, interstitial lung disease 57, systemic lupus erythematosus 53, myelodysplastic syndrome 50, amyotrophic lateral sclerosis 49, chronic lymphocytic leukemia 48, hemophilia 43, acute lymphoblastic leukemia 38, glioblastoma 37, diffuse large b cell lymphoma 35, narcolepsy 35, duchenne muscular dystrophy 35, mantle cell lymphoma 34, cholangiocarcinoma 33, scleroderma 32, primary myelofibrosis 31, pulmonary arterial hypertension 30, thalassemia 29, idiopathic pulmonary fibrosis 28, small lymphocytic lymphoma 28, hemophilia a 28, congenital adrenal hyperplasia 26, myotonic dystrophy 26, polycythemia 26, polycythemia vera 26, cardiogenic shock 25, juvenile idiopathic arthritis 24, marginal zone lymphoma 24, mastocytosis 24, spinal muscular atrophy 23, neuroblastoma 22, lynch syndrome 20, glycogen storage disease 20, liposarcoma 20, hodgkin lymphoma 19
+2026-12-29 17:37:07 UTC  Filled in the region for 0 sites from their city
+2026-12-29 17:37:08 UTC  oncology: 2184 studies at 12667 sites; lung 319, breast 268, leukemia 229, gyn 223, lymphoma 216, colorectal 201, solid 190, prostate 136, general 127, liver 120, skin 117, pancreas 113, upperGI 102, brain 94, bladder 87, headneck 85, childhood 85, sarcoma 78, myeloma 76, kidney 55, neuroendocrine 32, thyroid 26, mesothelioma 15, germcell 7
+2026-12-29 17:37:08 UTC  neurology: 811 studies at 2744 sites; neuromuscular 143, dementia 138, stroke 115, movement 108, braintumour 81, childneuro 70, ms 69, injury 45, epilepsy 42, als 39, sleep 36, headache 33, neuroinfect 16, generalneuro 7
+2026-12-29 17:37:08 UTC  other: 2991 studies at 10949 sites; heart 701, genetic 501, musculoskeletal 443, metabolic 425, immune 420, pain 347, digestive 328, skin 309, lung 298, women 291, infection 271, kidney 219, eyeent 186, blood 169, mental 166, general 164, healthy 63
+2026-12-29 17:37:08 UTC  rare: 1529 studies at 8332 sites; genetic 655, rarecancer 619, immune 440, blood 414, rareneuro 284, musculoskeletal 232, heart 217, metabolic 209, skin 181, lung 140, digestive 125, kidney 82, infection 69, eyeent 57, raregeneral 13
+2026-12-29 17:37:08 UTC  Wrote 5838 studies; removed 4 closed studies

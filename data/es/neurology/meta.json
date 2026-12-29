@@ -1,12 +1,12 @@
 {
- "built": "2026-12-28T20:22:53Z",
+ "built": "2026-12-29T17:38:06Z",
  "country": "Spain",
  "area": "neurology",
- "studies": 618,
- "registryTotal": 3651,
- "sites": 2332,
+ "studies": 619,
+ "registryTotal": 3653,
+ "sites": 2336,
  "bySource": {
-  "ctgov": 470,
+  "ctgov": 471,
   "ctis": 148,
   "isrctn": 0,
   "drks": 0
@@ -22,7 +22,7 @@
   "neuromuscular": 108,
   "braintumour": 49,
   "childneuro": 36,
-  "injury": 35,
+  "injury": 36,
   "sleep": 36,
   "als": 24,
   "generalneuro": 8,
@@ -31,7 +31,7 @@
  "kinds": {
   "treat": 456,
   "obs": 105,
-  "support": 51,
+  "support": 52,
   "diag": 6
  },
  "source": "ClinicalTrials.gov API v2"
