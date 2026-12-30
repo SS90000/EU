@@ -1,21 +1,21 @@
 {
- "built": "2026-12-29T17:36:00Z",
+ "built": "2026-12-30T20:15:48Z",
  "country": "Germany",
  "area": "neurology",
- "studies": 1114,
+ "studies": 1112,
  "registryTotal": 3147,
- "sites": 4256,
+ "sites": 4241,
  "bySource": {
   "ctgov": 415,
   "ctis": 131,
   "isrctn": 0,
-  "drks": 568
+  "drks": 566
  },
  "hcOnly": 0,
  "categories": {
-  "movement": 159,
+  "movement": 158,
   "dementia": 139,
-  "epilepsy": 83,
+  "epilepsy": 82,
   "als": 49,
   "neuromuscular": 172,
   "ms": 105,
@@ -30,7 +30,7 @@
  },
  "kinds": {
   "treat": 420,
-  "obs": 559,
+  "obs": 557,
   "support": 113,
   "diag": 22
  },

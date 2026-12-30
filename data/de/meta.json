@@ -1,24 +1,24 @@
 {
- "built": "2026-12-29T17:36:00Z",
+ "built": "2026-12-30T20:15:48Z",
  "country": "Germany",
- "studies": 9265,
+ "studies": 9274,
  "registryTotal": 3147,
  "areas": {
   "oncology": {
-   "studies": 2368,
-   "sites": 15563
+   "studies": 2367,
+   "sites": 15562
   },
   "neurology": {
-   "studies": 1114,
-   "sites": 4256
+   "studies": 1112,
+   "sites": 4241
   },
   "other": {
-   "studies": 6011,
-   "sites": 19167
+   "studies": 6023,
+   "sites": 19187
   },
   "rare": {
-   "studies": 1596,
-   "sites": 8791
+   "studies": 1595,
+   "sites": 8790
   }
  },
  "hcOnly": 0,
@@ -29,8 +29,8 @@
   "SUSPENDED": 57
  },
  "otherRegistries": {
-  "ctis": 1185,
-  "drks": 4933
+  "ctis": 1186,
+  "drks": 4941
  },
  "source": "ClinicalTrials.gov API v2; EU CTIS; DRKS (German Clinical Trials Register, CC BY 4.0)"
 }

@@ -1,12 +1,12 @@
 {
- "built": "2026-12-29T17:38:06Z",
+ "built": "2026-12-30T20:17:41Z",
  "country": "Spain",
  "studies": 5153,
  "registryTotal": 3653,
  "areas": {
   "oncology": {
    "studies": 1813,
-   "sites": 13822
+   "sites": 13824
   },
   "neurology": {
    "studies": 619,
@@ -14,7 +14,7 @@
   },
   "other": {
    "studies": 2819,
-   "sites": 12194
+   "sites": 12195
   },
   "rare": {
    "studies": 1281,
