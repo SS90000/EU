@@ -1,13 +1,13 @@
 {
- "built": "2026-12-30T20:15:48Z",
+ "built": "2026-12-31T17:31:59Z",
  "country": "Germany",
  "area": "oncology",
- "studies": 2367,
+ "studies": 2366,
  "registryTotal": 3147,
- "sites": 15562,
+ "sites": 15560,
  "bySource": {
   "ctgov": 1026,
-  "ctis": 424,
+  "ctis": 423,
   "isrctn": 0,
   "drks": 917
  },
@@ -19,7 +19,7 @@
   "sarcoma": 83,
   "lymphoma": 178,
   "solid": 156,
-  "myeloma": 84,
+  "myeloma": 83,
   "leukemia": 224,
   "childhood": 107,
   "pancreas": 120,
@@ -39,7 +39,7 @@
   "mesothelioma": 2
  },
  "kinds": {
-  "treat": 1226,
+  "treat": 1225,
   "diag": 57,
   "obs": 892,
   "support": 192

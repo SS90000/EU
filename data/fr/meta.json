@@ -1,16 +1,16 @@
 {
- "built": "2026-12-30T20:13:19Z",
+ "built": "2026-12-31T17:29:27Z",
  "country": "France",
  "studies": 8879,
  "registryTotal": 7428,
  "areas": {
   "oncology": {
-   "studies": 2552,
-   "sites": 19774
+   "studies": 2553,
+   "sites": 19777
   },
   "neurology": {
-   "studies": 1304,
-   "sites": 4818
+   "studies": 1303,
+   "sites": 4802
   },
   "other": {
    "studies": 5275,

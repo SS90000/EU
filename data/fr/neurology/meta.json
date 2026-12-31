@@ -1,13 +1,13 @@
 {
- "built": "2026-12-30T20:13:19Z",
+ "built": "2026-12-31T17:29:27Z",
  "country": "France",
  "area": "neurology",
- "studies": 1304,
+ "studies": 1303,
  "registryTotal": 7428,
- "sites": 4818,
+ "sites": 4802,
  "bySource": {
   "ctgov": 1143,
-  "ctis": 161,
+  "ctis": 160,
   "isrctn": 0,
   "drks": 0
  },
@@ -21,15 +21,15 @@
   "epilepsy": 85,
   "dementia": 171,
   "sleep": 72,
-  "ms": 93,
   "injury": 71,
   "neuroinfect": 25,
+  "ms": 92,
   "als": 41,
   "generalneuro": 30,
   "headache": 21
  },
  "kinds": {
-  "treat": 480,
+  "treat": 479,
   "obs": 381,
   "support": 325,
   "diag": 118

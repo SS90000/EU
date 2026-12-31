@@ -1,24 +1,24 @@
 {
- "built": "2026-12-30T20:15:48Z",
+ "built": "2026-12-31T17:31:59Z",
  "country": "Germany",
  "studies": 9274,
  "registryTotal": 3147,
  "areas": {
   "oncology": {
-   "studies": 2367,
-   "sites": 15562
+   "studies": 2366,
+   "sites": 15560
   },
   "neurology": {
    "studies": 1112,
-   "sites": 4241
+   "sites": 4228
   },
   "other": {
-   "studies": 6023,
-   "sites": 19187
+   "studies": 6024,
+   "sites": 19182
   },
   "rare": {
-   "studies": 1595,
-   "sites": 8790
+   "studies": 1594,
+   "sites": 8788
   }
  },
  "hcOnly": 0,

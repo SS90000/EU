@@ -1,24 +1,24 @@
 {
- "built": "2026-12-30T20:16:46Z",
+ "built": "2026-12-31T17:33:06Z",
  "country": "Italy",
  "area": "rare",
- "studies": 1529,
+ "studies": 1528,
  "registryTotal": 4629,
- "sites": 8332,
+ "sites": 8319,
  "bySource": {
   "ctgov": 1034,
-  "ctis": 495,
+  "ctis": 494,
   "isrctn": 0,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
   "lung": 140,
-  "genetic": 655,
+  "genetic": 654,
   "rareneuro": 284,
   "heart": 217,
   "infection": 69,
-  "rarecancer": 619,
+  "rarecancer": 618,
   "skin": 181,
   "immune": 440,
   "blood": 414,
@@ -30,7 +30,7 @@
   "raregeneral": 13
  },
  "kinds": {
-  "treat": 1010,
+  "treat": 1009,
   "obs": 438,
   "support": 57,
   "diag": 24
