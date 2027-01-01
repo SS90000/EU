@@ -1,13 +1,13 @@
 {
- "built": "2026-12-31T17:31:59Z",
+ "built": "2027-01-01T17:45:20Z",
  "country": "Germany",
  "area": "neurology",
- "studies": 1112,
+ "studies": 1111,
  "registryTotal": 3147,
- "sites": 4228,
+ "sites": 4227,
  "bySource": {
   "ctgov": 415,
-  "ctis": 131,
+  "ctis": 130,
   "isrctn": 0,
   "drks": 566
  },
@@ -17,7 +17,7 @@
   "dementia": 139,
   "epilepsy": 82,
   "als": 49,
-  "neuromuscular": 172,
+  "neuromuscular": 171,
   "ms": 105,
   "braintumour": 128,
   "stroke": 193,
@@ -29,7 +29,7 @@
   "neuroinfect": 21
  },
  "kinds": {
-  "treat": 420,
+  "treat": 419,
   "obs": 557,
   "support": 113,
   "diag": 22

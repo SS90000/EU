@@ -1,13 +1,13 @@
 {
- "built": "2026-12-31T17:29:27Z",
+ "built": "2027-01-01T17:42:52Z",
  "country": "France",
  "area": "rare",
- "studies": 2026,
+ "studies": 2027,
  "registryTotal": 7428,
- "sites": 12248,
+ "sites": 12251,
  "bySource": {
   "ctgov": 1483,
-  "ctis": 543,
+  "ctis": 544,
   "isrctn": 0,
   "drks": 0
  },
@@ -15,7 +15,7 @@
  "categories": {
   "rareneuro": 381,
   "musculoskeletal": 319,
-  "genetic": 826,
+  "genetic": 827,
   "raregeneral": 36,
   "rarecancer": 709,
   "blood": 471,
@@ -24,13 +24,13 @@
   "immune": 538,
   "skin": 305,
   "digestive": 165,
-  "metabolic": 273,
+  "metabolic": 274,
   "infection": 108,
   "heart": 325,
   "eyeent": 119
  },
  "kinds": {
-  "treat": 1195,
+  "treat": 1196,
   "obs": 511,
   "support": 219,
   "diag": 101

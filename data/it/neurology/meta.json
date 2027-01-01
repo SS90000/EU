@@ -1,13 +1,13 @@
 {
- "built": "2026-12-31T17:33:06Z",
+ "built": "2027-01-01T17:46:26Z",
  "country": "Italy",
  "area": "neurology",
- "studies": 810,
+ "studies": 809,
  "registryTotal": 4629,
- "sites": 2729,
+ "sites": 2726,
  "bySource": {
   "ctgov": 679,
-  "ctis": 131,
+  "ctis": 130,
   "isrctn": 0,
   "drks": 0
  },
@@ -16,7 +16,7 @@
   "stroke": 115,
   "headache": 33,
   "ms": 68,
-  "neuromuscular": 143,
+  "neuromuscular": 142,
   "dementia": 138,
   "movement": 108,
   "als": 39,
@@ -29,7 +29,7 @@
   "generalneuro": 7
  },
  "kinds": {
-  "treat": 404,
+  "treat": 403,
   "obs": 290,
   "support": 86,
   "diag": 30

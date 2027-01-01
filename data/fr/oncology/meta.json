@@ -1,20 +1,20 @@
 {
- "built": "2026-12-31T17:29:27Z",
+ "built": "2027-01-01T17:42:52Z",
  "country": "France",
  "area": "oncology",
- "studies": 2553,
+ "studies": 2554,
  "registryTotal": 7428,
- "sites": 19777,
+ "sites": 19785,
  "bySource": {
   "ctgov": 1951,
-  "ctis": 602,
+  "ctis": 603,
   "isrctn": 0,
   "drks": 0
  },
  "hcOnly": 0,
  "categories": {
   "solid": 309,
-  "breast": 299,
+  "breast": 300,
   "upperGI": 117,
   "skin": 126,
   "leukemia": 275,
@@ -39,7 +39,7 @@
   "thyroid": 12
  },
  "kinds": {
-  "treat": 1591,
+  "treat": 1592,
   "obs": 459,
   "diag": 122,
   "support": 381
