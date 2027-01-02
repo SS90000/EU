@@ -1,20 +1,20 @@
-2027-01-01 17:42:52 UTC  Rare-disease name list: 24644 names
-2027-01-01 17:42:53 UTC  Registry reports 3147 open studies with a site in Germany
-2027-01-01 17:43:14 UTC  Downloaded 3147 study records; 0 detail files new or changed
-2027-01-01 17:43:15 UTC  CTIS: using today's download (4140 trials)
-2027-01-01 17:43:15 UTC  CTIS Germany: 1185 trials not on ClinicalTrials.gov (459 skipped as already there)
-2027-01-01 17:43:15 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22German failed (HTTP Error 404: Not Found); retrying in 5s
-2027-01-01 17:43:20 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22German failed (HTTP Error 404: Not Found); retrying in 10s
-2027-01-01 17:43:30 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22German failed (HTTP Error 404: Not Found); retrying in 15s
-2027-01-01 17:43:45 UTC  ISRCTN step skipped (RuntimeError('https://www.isrctn.com/api/query/format/default?q=recruitmen did not respond'))
-2027-01-01 17:45:14 UTC  DRKS: 4941 trials added; 50 already on ClinicalTrials.gov, CTIS or ISRCTN; 4614 left out because they were last updated before 2025 (not under the open licence); 236 recruit only outside Germany
-2027-01-01 17:45:15 UTC  Map positions: 20497 sites placed, 774 without a position (0 new place lookups)
-2027-01-01 17:45:20 UTC  Added 6126 trials from European registries: ctis 1185, drks 4941
-2027-01-01 17:45:20 UTC  Left out (not open to new participants): ACTIVE_NOT_RECRUITING 1788, ENROLLING_BY_INVITATION 142, SUSPENDED 57
-2027-01-01 17:45:20 UTC  Most frequent rare-disease matches: multiple myeloma 135, systemic lupus erythematosus 111, glioblastoma 88, amyloidosis 84, myasthenia gravis 65, acute myeloid leukemia 62, scleroderma 56, myelodysplastic syndrome 53, follicular lymphoma 53, hemophilia 53, muscular dystrophy 52, interstitial lung disease 49, systemic sclerosis 48, cardiogenic shock 44, astrocytoma 43, acute lymphoblastic leukemia 42, pulmonary arterial hypertension 39, amyotrophic lateral sclerosis 38, chronic lymphocytic leukemia 38, diffuse large b cell lymphoma 38, vasculitis 37, tuberculosis 35, hemophilia a 34, cystic fibrosis 32, spinal muscular atrophy 31, cholangiocarcinoma 29, mantle cell lymphoma 27, idiopathic pulmonary fibrosis 27, neuroblastoma 27, complex regional pain syndrome 27, narcolepsy 26, encephalitis 25, inflammatory myopathy 24, idiopathic inflammatory myopathy 23, hodgkin lymphoma 23, giant cell arteritis 22, mastocytosis 22, soft tissue sarcoma 21, glioblastoma multiforme 21, small lymphocytic lymphoma 20
-2027-01-01 17:45:20 UTC  Filled in the region for 0 sites from their city
-2027-01-01 17:45:20 UTC  oncology: 2366 studies at 15560 sites; lung 281, breast 252, general 244, leukemia 224, colorectal 196, prostate 185, lymphoma 178, brain 170, liver 158, solid 156, skin 152, gyn 150, headneck 141, upperGI 136, pancreas 120, childhood 107, bladder 95, sarcoma 83, myeloma 83, kidney 46, neuroendocrine 36, germcell 12, thyroid 12, mesothelioma 2
-2027-01-01 17:45:20 UTC  neurology: 1111 studies at 4227 sites; stroke 193, neuromuscular 171, movement 158, dementia 139, braintumour 128, ms 105, epilepsy 82, childneuro 76, als 49, headache 36, sleep 32, injury 30, generalneuro 21, neuroinfect 21
-2027-01-01 17:45:20 UTC  other: 6024 studies at 19182 sites; heart 1034, general 926, pain 812, musculoskeletal 769, mental 655, metabolic 574, genetic 555, immune 539, infection 501, lung 467, skin 433, eyeent 355, women 352, digestive 346, kidney 304, healthy 273, blood 175
-2027-01-01 17:45:21 UTC  rare: 1593 studies at 8787 sites; genetic 617, rarecancer 570, immune 392, blood 322, rareneuro 307, heart 222, musculoskeletal 195, skin 185, lung 173, metabolic 173, digestive 119, kidney 80, infection 74, raregeneral 67, eyeent 55
-2027-01-01 17:45:21 UTC  Wrote 9273 studies; removed 1 closed studies
+2027-01-02 16:31:32 UTC  Rare-disease name list: 24644 names
+2027-01-02 16:31:32 UTC  Registry reports 3147 open studies with a site in Germany
+2027-01-02 16:31:50 UTC  Downloaded 3147 study records; 0 detail files new or changed
+2027-01-02 16:31:51 UTC  CTIS: using today's download (4139 trials)
+2027-01-02 16:31:51 UTC  CTIS Germany: 1185 trials not on ClinicalTrials.gov (458 skipped as already there)
+2027-01-02 16:31:51 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22German failed (HTTP Error 404: Not Found); retrying in 5s
+2027-01-02 16:31:56 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22German failed (HTTP Error 404: Not Found); retrying in 10s
+2027-01-02 16:32:07 UTC  Request to https://www.isrctn.com/api/query/format/default?q=recruitmentCountry%3A%22German failed (HTTP Error 404: Not Found); retrying in 15s
+2027-01-02 16:32:22 UTC  ISRCTN step skipped (RuntimeError('https://www.isrctn.com/api/query/format/default?q=recruitmen did not respond'))
+2027-01-02 16:33:49 UTC  DRKS: 4941 trials added; 50 already on ClinicalTrials.gov, CTIS or ISRCTN; 4614 left out because they were last updated before 2025 (not under the open licence); 236 recruit only outside Germany
+2027-01-02 16:33:50 UTC  Map positions: 20497 sites placed, 774 without a position (0 new place lookups)
+2027-01-02 16:33:55 UTC  Added 6126 trials from European registries: ctis 1185, drks 4941
+2027-01-02 16:33:55 UTC  Left out (not open to new participants): ACTIVE_NOT_RECRUITING 1788, ENROLLING_BY_INVITATION 142, SUSPENDED 57
+2027-01-02 16:33:55 UTC  Most frequent rare-disease matches: multiple myeloma 135, systemic lupus erythematosus 111, glioblastoma 88, amyloidosis 84, myasthenia gravis 65, acute myeloid leukemia 62, scleroderma 56, myelodysplastic syndrome 53, follicular lymphoma 53, hemophilia 53, muscular dystrophy 52, interstitial lung disease 49, systemic sclerosis 48, cardiogenic shock 44, astrocytoma 43, acute lymphoblastic leukemia 42, pulmonary arterial hypertension 39, amyotrophic lateral sclerosis 38, chronic lymphocytic leukemia 38, diffuse large b cell lymphoma 38, vasculitis 37, tuberculosis 35, hemophilia a 34, cystic fibrosis 32, spinal muscular atrophy 31, cholangiocarcinoma 29, mantle cell lymphoma 27, idiopathic pulmonary fibrosis 27, neuroblastoma 27, complex regional pain syndrome 27, narcolepsy 26, encephalitis 25, inflammatory myopathy 24, idiopathic inflammatory myopathy 23, hodgkin lymphoma 23, giant cell arteritis 22, mastocytosis 22, soft tissue sarcoma 21, glioblastoma multiforme 21, small lymphocytic lymphoma 20
+2027-01-02 16:33:56 UTC  Filled in the region for 0 sites from their city
+2027-01-02 16:33:56 UTC  oncology: 2366 studies at 15560 sites; lung 281, breast 252, general 244, leukemia 224, colorectal 196, prostate 185, lymphoma 178, brain 170, liver 158, solid 156, skin 152, gyn 150, headneck 141, upperGI 136, pancreas 120, childhood 107, bladder 95, sarcoma 83, myeloma 83, kidney 46, neuroendocrine 36, germcell 12, thyroid 12, mesothelioma 2
+2027-01-02 16:33:56 UTC  neurology: 1111 studies at 4227 sites; stroke 193, neuromuscular 171, movement 158, dementia 139, braintumour 128, ms 105, epilepsy 82, childneuro 76, als 49, headache 36, sleep 32, injury 30, generalneuro 21, neuroinfect 21
+2027-01-02 16:33:56 UTC  other: 6024 studies at 19182 sites; heart 1034, general 926, pain 812, musculoskeletal 769, mental 655, metabolic 574, genetic 555, immune 539, infection 501, lung 467, skin 433, eyeent 355, women 352, digestive 346, kidney 304, healthy 273, blood 175
+2027-01-02 16:33:56 UTC  rare: 1593 studies at 8787 sites; genetic 617, rarecancer 570, immune 392, blood 322, rareneuro 307, heart 222, musculoskeletal 195, skin 185, lung 173, metabolic 173, digestive 119, kidney 80, infection 74, raregeneral 67, eyeent 55
+2027-01-02 16:33:56 UTC  Wrote 9273 studies; removed 0 closed studies
